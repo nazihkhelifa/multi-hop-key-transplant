@@ -1,0 +1,406 @@
+[
+ {
+  "pair": "Qwen2.5-0.5B -> SmolLM2-360M",
+  "facts_kept": 846,
+  "dropped_first_token": 4,
+  "dropped_answer_in_subject": 446,
+  "train": 462,
+  "test_swaps": 206,
+  "layers": [
+   8,
+   16
+  ],
+  "depth": [
+   0.333,
+   0.5
+  ],
+  "rotation": 32.0,
+  "rotation_hits": 66,
+  "self_swap": 34.5,
+  "self_swap_hits": 71,
+  "retention": 0.93,
+  "retention_ci": [
+   0.673,
+   1.087
+  ],
+  "rotation_ci_cluster": [
+   20.561,
+   39.85
+  ],
+  "random": 4.9,
+  "shuffled": 2.9,
+  "mean_key": 5.8,
+  "best_control": 5.8,
+  "ridge": 27.7,
+  "ridge_rescaled": 32.5,
+  "mknn_layers": [
+   21,
+   27
+  ],
+  "mknn_depth": [
+   0.875,
+   0.844
+  ],
+  "rotation_at_mknn": 0.0,
+  "rotation_at_mknn_hits": 0,
+  "macro_rotation": 25.0,
+  "macro_self_swap": 30.7,
+  "val_acc_selected": 46.2,
+  "seconds": 534,
+  "per_relation": {
+   "P103": {
+    "n": 70,
+    "rotation": 29,
+    "self_swap": 23
+   },
+   "P27": {
+    "n": 24,
+    "rotation": 1,
+    "self_swap": 3
+   },
+   "P37": {
+    "n": 31,
+    "rotation": 15,
+    "self_swap": 17
+   },
+   "P17": {
+    "n": 13,
+    "rotation": 5,
+    "self_swap": 5
+   },
+   "P364": {
+    "n": 32,
+    "rotation": 9,
+    "self_swap": 14
+   },
+   "P178": {
+    "n": 20,
+    "rotation": 5,
+    "self_swap": 4
+   },
+   "P176": {
+    "n": 7,
+    "rotation": 1,
+    "self_swap": 1
+   },
+   "P937": {
+    "n": 7,
+    "rotation": 0,
+    "self_swap": 2
+   },
+   "P36": {
+    "n": 2,
+    "rotation": 1,
+    "self_swap": 2
+   }
+  }
+ },
+ {
+  "pair": "Qwen2.5-1.5B -> Qwen2.5-0.5B",
+  "facts_kept": 978,
+  "dropped_first_token": 4,
+  "dropped_answer_in_subject": 492,
+  "train": 538,
+  "test_swaps": 238,
+  "layers": [
+   9,
+   13
+  ],
+  "depth": [
+   0.321,
+   0.542
+  ],
+  "rotation": 33.2,
+  "rotation_hits": 79,
+  "self_swap": 37.0,
+  "self_swap_hits": 88,
+  "retention": 0.898,
+  "retention_ci": [
+   0.69,
+   1.034
+  ],
+  "rotation_ci_cluster": [
+   19.229,
+   40.732
+  ],
+  "random": 5.9,
+  "shuffled": 3.8,
+  "mean_key": 6.3,
+  "best_control": 6.3,
+  "ridge": 31.5,
+  "ridge_rescaled": 31.5,
+  "mknn_layers": [
+   26,
+   22
+  ],
+  "mknn_depth": [
+   0.929,
+   0.917
+  ],
+  "rotation_at_mknn": 0.0,
+  "rotation_at_mknn_hits": 0,
+  "macro_rotation": 27.2,
+  "macro_self_swap": 29.7,
+  "val_acc_selected": 37.4,
+  "seconds": 770,
+  "per_relation": {
+   "P178": {
+    "n": 32,
+    "rotation": 9,
+    "self_swap": 10
+   },
+   "P103": {
+    "n": 79,
+    "rotation": 35,
+    "self_swap": 41
+   },
+   "P27": {
+    "n": 32,
+    "rotation": 1,
+    "self_swap": 5
+   },
+   "P176": {
+    "n": 3,
+    "rotation": 0,
+    "self_swap": 0
+   },
+   "P449": {
+    "n": 3,
+    "rotation": 0,
+    "self_swap": 0
+   },
+   "P17": {
+    "n": 8,
+    "rotation": 1,
+    "self_swap": 1
+   },
+   "P364": {
+    "n": 34,
+    "rotation": 13,
+    "self_swap": 12
+   },
+   "P37": {
+    "n": 36,
+    "rotation": 17,
+    "self_swap": 16
+   },
+   "P937": {
+    "n": 6,
+    "rotation": 1,
+    "self_swap": 1
+   },
+   "P36": {
+    "n": 3,
+    "rotation": 2,
+    "self_swap": 2
+   },
+   "P495": {
+    "n": 2,
+    "rotation": 0,
+    "self_swap": 0
+   }
+  }
+ },
+ {
+  "pair": "Qwen2.5-1.5B -> SmolLM2-360M",
+  "facts_kept": 998,
+  "dropped_first_token": 5,
+  "dropped_answer_in_subject": 477,
+  "train": 550,
+  "test_swaps": 245,
+  "layers": [
+   17,
+   20
+  ],
+  "depth": [
+   0.607,
+   0.625
+  ],
+  "rotation": 38.4,
+  "rotation_hits": 94,
+  "self_swap": 42.9,
+  "self_swap_hits": 105,
+  "retention": 0.895,
+  "retention_ci": [
+   0.776,
+   0.988
+  ],
+  "rotation_ci_cluster": [
+   27.965,
+   45.299
+  ],
+  "random": 6.1,
+  "shuffled": 4.1,
+  "mean_key": 8.6,
+  "best_control": 8.6,
+  "ridge": 35.1,
+  "ridge_rescaled": 38.8,
+  "mknn_layers": [
+   23,
+   27
+  ],
+  "mknn_depth": [
+   0.821,
+   0.844
+  ],
+  "rotation_at_mknn": 1.2,
+  "rotation_at_mknn_hits": 3,
+  "macro_rotation": 31.2,
+  "macro_self_swap": 34.4,
+  "val_acc_selected": 36.0,
+  "seconds": 628,
+  "per_relation": {
+   "P17": {
+    "n": 19,
+    "rotation": 6,
+    "self_swap": 5
+   },
+   "P27": {
+    "n": 17,
+    "rotation": 1,
+    "self_swap": 2
+   },
+   "P178": {
+    "n": 35,
+    "rotation": 9,
+    "self_swap": 11
+   },
+   "P103": {
+    "n": 81,
+    "rotation": 41,
+    "self_swap": 40
+   },
+   "P37": {
+    "n": 39,
+    "rotation": 24,
+    "self_swap": 25
+   },
+   "P364": {
+    "n": 34,
+    "rotation": 9,
+    "self_swap": 14
+   },
+   "P176": {
+    "n": 6,
+    "rotation": 1,
+    "self_swap": 1
+   },
+   "P937": {
+    "n": 4,
+    "rotation": 0,
+    "self_swap": 1
+   },
+   "P36": {
+    "n": 4,
+    "rotation": 2,
+    "self_swap": 4
+   },
+   "P449": {
+    "n": 2,
+    "rotation": 0,
+    "self_swap": 0
+   },
+   "P495": {
+    "n": 4,
+    "rotation": 1,
+    "self_swap": 2
+   }
+  }
+ },
+ {
+  "pair": "SmolLM2-360M -> Qwen2.5-0.5B",
+  "facts_kept": 846,
+  "dropped_first_token": 4,
+  "dropped_answer_in_subject": 446,
+  "train": 462,
+  "test_swaps": 206,
+  "layers": [
+   11,
+   6
+  ],
+  "depth": [
+   0.344,
+   0.25
+  ],
+  "rotation": 31.1,
+  "rotation_hits": 64,
+  "self_swap": 45.6,
+  "self_swap_hits": 94,
+  "retention": 0.681,
+  "retention_ci": [
+   0.403,
+   0.854
+  ],
+  "rotation_ci_cluster": [
+   17.6,
+   39.661
+  ],
+  "random": 7.8,
+  "shuffled": 5.3,
+  "mean_key": 4.9,
+  "best_control": 7.8,
+  "ridge": 32.0,
+  "ridge_rescaled": 36.4,
+  "mknn_layers": [
+   27,
+   21
+  ],
+  "mknn_depth": [
+   0.844,
+   0.875
+  ],
+  "rotation_at_mknn": 5.8,
+  "rotation_at_mknn_hits": 12,
+  "macro_rotation": 23.5,
+  "macro_self_swap": 40.3,
+  "val_acc_selected": 34.3,
+  "seconds": 633,
+  "per_relation": {
+   "P103": {
+    "n": 70,
+    "rotation": 23,
+    "self_swap": 32
+   },
+   "P27": {
+    "n": 24,
+    "rotation": 2,
+    "self_swap": 10
+   },
+   "P37": {
+    "n": 31,
+    "rotation": 18,
+    "self_swap": 18
+   },
+   "P17": {
+    "n": 13,
+    "rotation": 2,
+    "self_swap": 7
+   },
+   "P364": {
+    "n": 32,
+    "rotation": 14,
+    "self_swap": 16
+   },
+   "P178": {
+    "n": 20,
+    "rotation": 3,
+    "self_swap": 6
+   },
+   "P176": {
+    "n": 7,
+    "rotation": 1,
+    "self_swap": 3
+   },
+   "P937": {
+    "n": 7,
+    "rotation": 0,
+    "self_swap": 0
+   },
+   "P36": {
+    "n": 2,
+    "rotation": 1,
+    "self_swap": 2
+   }
+  }
+ }
+]

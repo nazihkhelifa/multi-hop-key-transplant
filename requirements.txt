@@ -1,0 +1,9 @@
+# Versions used for the one-hop results (CPU-only torch):
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+# For the multi-hop experiments a CUDA build of torch is recommended (the J-lens fit
+# backpropagates through every layer); the scripts use the GPU automatically if present.
+torch==2.15.0
+transformers==5.24.1
+numpy==2.5.5
+# multi-hop only: reading WikiText-2 for the J-lens fit
+pyarrow

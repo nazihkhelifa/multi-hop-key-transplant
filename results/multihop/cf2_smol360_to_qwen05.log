@@ -1,0 +1,32 @@
+[     4s] 540 items known by both models
+[     4s] pairs val 268 test 264 cross-question test 256
+[   205s] val full/fact: best donor,recip layers 11,12 -> 47.8%
+[   367s] val full/word: best donor,recip layers 11,16 -> 34.0%
+[   455s] val space/fact: best start,width,alpha 8,4,4 -> 55.6%
+[   539s] val wordmed: best start,width,alpha 8,4,4 -> 43.3%
+[   543s] test full/fact                 46.2% [40.3, 52.2]  keeps own 32.6%
+[   548s] test full/fact@city_layers     40.2% [34.4, 46.2]  keeps own 37.9%
+[   551s] test full/word                 33.3% [27.9, 39.2]  keeps own 45.5%
+[   555s] test full/random                5.3% [3.2, 8.7]  keeps own 72.0%
+[   560s] test self                      47.7% [41.8, 53.7]  keeps own 36.0%
+[   563s] test mean                       4.9% [2.9, 8.2]  keeps own 68.9%
+[   568s] test space/fact                53.4% [47.4, 59.3]  keeps own 32.6%
+[   573s] test space/random               5.3% [3.2, 8.7]  keeps own 59.1%
+[   577s] test rest_space                 1.9% [0.8, 4.4]  keeps own 87.1%
+[   582s] test wordmed                   42.0% [36.2, 48.1]  keeps own 37.5%
+[   586s] test wordmed/shuffled           4.5% [2.6, 7.8]  keeps own 50.4%
+[   591s] test pca_8                     15.2% [11.3, 20.0]  keeps own 73.1%
+[   596s] test pca_32                    32.2% [26.9, 38.1]  keeps own 48.1%
+[   600s] test pca_128                   47.3% [41.4, 53.4]  keeps own 33.3%
+[   605s] test pca_512                   48.1% [42.1, 54.1]  keeps own 31.1%
+[   609s] cross full/fact     48.0% [42.0, 54.2]
+[   613s] cross self          50.0% [43.9, 56.1]
+[   617s] cross full/random    7.4% [4.8, 11.3]
+[   621s] cross space/fact    48.8% [42.8, 54.9]
+[   672s] J-lens layer 13: donor bridge beats own  fact 93.9% | random 42.8% | no swap 1.9%; donor bridge top-10 fact 49.2%
+[   672s] J-lens layer 15: donor bridge beats own  fact 94.3% | random 43.2% | no swap 1.9%; donor bridge top-10 fact 66.3%
+[   672s] J-lens layer 18: donor bridge beats own  fact 89.8% | random 32.2% | no swap 1.5%; donor bridge top-10 fact 15.9%
+[   672s] bridge-word nearest neighbour (fact rotation): top-1 83.7% of 98
+[   672s] bridge-word nearest neighbour (word rotation): top-1 92.9% of 98
+[   672s] bridge-word nearest neighbour (random rotation): top-1 3.1% of 98
+[   672s] saved ../../results/multihop/cf2_smol360_to_qwen05.json

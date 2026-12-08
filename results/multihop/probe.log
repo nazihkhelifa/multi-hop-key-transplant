@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 136/290 [00:00<00:00, 1347.93it/s]Loading weights:  93%|█████████▎| 271/290 [00:00<00:00, 1277.92it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1308.90it/s]
+qwen05 capital correct 85 of 106
+qwen05 language correct 97 of 106
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  73%|███████▎  | 247/338 [00:00<00:00, 2460.50it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 3115.04it/s]
+qwen15 capital correct 95 of 106
+qwen15 language correct 99 of 106
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:18,  2.09it/s]Loading weights:  36%|███▌      | 103/290 [00:00<00:00, 234.31it/s]Loading weights:  56%|█████▌    | 162/290 [00:00<00:00, 234.84it/s]Loading weights:  71%|███████   | 205/290 [00:01<00:00, 208.74it/s]Loading weights:  82%|████████▏ | 238/290 [00:01<00:00, 205.31it/s]Loading weights:  92%|█████████▏| 266/290 [00:01<00:00, 201.54it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 192.61it/s]
+smol360 capital correct 63 of 106
+smol360 language correct 96 of 106

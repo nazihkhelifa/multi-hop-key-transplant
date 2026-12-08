@@ -1,0 +1,530 @@
+{
+ "donor": "smol360",
+ "recipient": "qwen05",
+ "n_shared_words": 24413,
+ "n_train": 12198,
+ "n_test_pool": 4000,
+ "chance_top1": 0.00025,
+ "at_city_swap_layers": {
+  "layers": [
+   22,
+   7
+  ],
+  "depth": [
+   0.69,
+   0.29
+  ],
+  "word": {
+   "held_out_words": {
+    "top1": 0.9802500000000001,
+    "top10": 0.99525,
+    "median_rank": 0.0,
+    "pool": 4000
+   },
+   "countries": {
+    "top1": 1.0,
+    "top10": 1.0,
+    "median_rank": 0.0,
+    "pool": 4018
+   }
+  },
+  "random": {
+   "held_out_words": {
+    "top1": 0.0005,
+    "top10": 0.0025,
+    "median_rank": 1820.0,
+    "pool": 4000
+   },
+   "countries": {
+    "top1": 0.0,
+    "top10": 0.0,
+    "median_rank": 3326.0,
+    "pool": 4018
+   }
+  },
+  "fact": {
+   "held_out_words": {
+    "top1": 0.50925,
+    "top10": 0.79525,
+    "median_rank": 0.0,
+    "pool": 4000
+   },
+   "countries": {
+    "top1": 0.9444444444444444,
+    "top10": 1.0,
+    "median_rank": 0.0,
+    "pool": 4018
+   }
+  }
+ },
+ "depth_sweep": [
+  {
+   "layers": [
+    3,
+    2
+   ],
+   "depth": [
+    0.09,
+    0.08
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.84125,
+     "top10": 0.9525,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.00025,
+     "top10": 0.00275,
+     "median_rank": 1979.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.0,
+     "median_rank": 2833.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.231,
+     "top10": 0.51775,
+     "median_rank": 8.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.8333333333333333,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  },
+  {
+   "layers": [
+    6,
+    5
+   ],
+   "depth": [
+    0.19,
+    0.21
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.8225,
+     "top10": 0.9400000000000001,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.0,
+     "top10": 0.0032500000000000003,
+     "median_rank": 1959.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.0,
+     "median_rank": 1656.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.23850000000000002,
+     "top10": 0.5045000000000001,
+     "median_rank": 9.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.9444444444444444,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  },
+  {
+   "layers": [
+    10,
+    7
+   ],
+   "depth": [
+    0.31,
+    0.29
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.95975,
+     "top10": 0.9925,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.00025,
+     "top10": 0.0022500000000000003,
+     "median_rank": 1749.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.05555555555555555,
+     "median_rank": 952.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.457,
+     "top10": 0.75675,
+     "median_rank": 1.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.9444444444444444,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  },
+  {
+   "layers": [
+    13,
+    10
+   ],
+   "depth": [
+    0.41,
+    0.42
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.9805,
+     "top10": 0.995,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.0,
+     "top10": 0.00425,
+     "median_rank": 1967.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.0,
+     "median_rank": 2641.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.5992500000000001,
+     "top10": 0.8442500000000001,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.9444444444444444,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  },
+  {
+   "layers": [
+    16,
+    12
+   ],
+   "depth": [
+    0.5,
+    0.5
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.987,
+     "top10": 0.9955,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.0,
+     "top10": 0.00275,
+     "median_rank": 2012.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.0,
+     "median_rank": 3667.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.5535,
+     "top10": 0.81725,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.9444444444444444,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  },
+  {
+   "layers": [
+    19,
+    14
+   ],
+   "depth": [
+    0.59,
+    0.58
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.991,
+     "top10": 0.99775,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.0005,
+     "top10": 0.0035,
+     "median_rank": 1893.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.0,
+     "median_rank": 1150.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.634,
+     "top10": 0.87775,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  },
+  {
+   "layers": [
+    22,
+    17
+   ],
+   "depth": [
+    0.69,
+    0.71
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.99625,
+     "top10": 0.99925,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.0,
+     "top10": 0.002,
+     "median_rank": 2051.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.0,
+     "median_rank": 2732.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.46625,
+     "top10": 0.7665000000000001,
+     "median_rank": 1.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.9444444444444444,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  },
+  {
+   "layers": [
+    26,
+    19
+   ],
+   "depth": [
+    0.81,
+    0.79
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.997,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.0005,
+     "top10": 0.003,
+     "median_rank": 2038.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.0,
+     "median_rank": 3444.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.398,
+     "top10": 0.68025,
+     "median_rank": 2.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.8888888888888888,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  },
+  {
+   "layers": [
+    29,
+    22
+   ],
+   "depth": [
+    0.91,
+    0.92
+   ],
+   "word": {
+    "held_out_words": {
+     "top1": 0.99675,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 1.0,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   },
+   "random": {
+    "held_out_words": {
+     "top1": 0.0,
+     "top10": 0.00175,
+     "median_rank": 2040.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.0,
+     "top10": 0.0,
+     "median_rank": 1746.0,
+     "pool": 4018
+    }
+   },
+   "fact": {
+    "held_out_words": {
+     "top1": 0.31075,
+     "top10": 0.582,
+     "median_rank": 5.0,
+     "pool": 4000
+    },
+    "countries": {
+     "top1": 0.9444444444444444,
+     "top10": 1.0,
+     "median_rank": 0.0,
+     "pool": 4018
+    }
+   }
+  }
+ ]
+}

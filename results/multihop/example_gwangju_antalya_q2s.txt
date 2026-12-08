@@ -1,0 +1,77 @@
+﻿============================================================================================
+DONOR  qwen05: '... Gwangju is a city in a country whose capital is'  (hidden step: Korea, answer Seoul)
+RECIP  smol360: '... Antalya is a city in a country whose capital is'  (hidden step: Turkey, answer Ankara)
+Swap at the city word: donor layer 7/24 -> recipient layer 12/32, map = fact-rotation
+============================================================================================
+
+[1] DONOR qwen05, J-lens at the city word 'Gwangju' (rank 0 = top word)
+ layer | rank Korea     | rank Seoul     | top J-lens words
+     2 | 55687          | 23432          | ju, ji, juan, JI, Ju, jun
+     4 | 16655          | 847            | ji, ji, fu, ju, Japanese, Japan
+     6 | 42             | 4              | ji, Seoul, Korean, Japanese, Japan, ji
+     8 | 6              | 1              | Seoul, Korean, Japan, Koreans, Korea, Japanese
+    10 | 4              | 3              | Korean, Seoul, Korea, Japan, Koreans, Hyundai
+    12 | 3              | 4              | Korean, Korea, Seoul, Hyundai, Japan, Indonesia
+    14 | 4              | 2              | Seoul, Korean, Korea, Japan, Jakarta, Hyundai
+    16 | 3              | 1              | Seoul, Korea, Korean, Japan, Hyundai, Jakarta
+    18 | 2              | 1              | Seoul, Korea, Korean, City, city, municipality
+    20 | 10             | 13             | is, was, is, isn, Korea, Seoul
+    22 | 27             | 15             | is, isn, has, was, belongs, is
+    donor's own answer: Seoul 72%, Bus 7%, Pyongyang 3%, Se 2%, Da 2%
+
+[2] RECIPIENT smol360, J-lens at the city word 'Antalya', before any swap
+ layer | rank Turkey    | rank Korea     | top J-lens words
+     2 | 38955          | 16460          | vera, iza, dont, ota, ova, ie
+     5 | 39343          | 20320          | dont, vera, ie, sper, hd, ova
+     8 | 886            | 787            | india, akistan, arab, ai, va, german
+    11 | 23             | 433            | Turkish, Istanbul, Ottoman, Turks, Albanian, Muslim
+    14 | 8              | 246            | Turkish, Istanbul, Albanian, Turks, Ottoman, Anatolia
+    17 | 10             | 247            | Turkish, Istanbul, Albanian, Ottoman, Turks, Turk
+    20 | 6              | 185            | Turkish, Istanbul, Turks, Albanian, Ottoman, Anatolia
+    23 | 4              | 149            | Turkish, Istanbul, Ottoman, Turks, Turkey, stanbul
+    26 | 4              | 265            | is, Istanbul, was, are, Turkey, Turkish
+    29 | 13             | 3856           | is, belongs, has, was, is, sits
+    recipient's own answer: Ank 59%, Ant 12%, Istanbul 9%, Ad 5%, � 4%
+
+Rotation: Plato's Key, fit on 846 one-hop facts both models know (no city questions).
+  shape 960 x 896  (recipient width x donor width), global scale s = 11.632
+
+[3] THE VECTOR WE MOVE (city word, before the recipient runs on it)
+  donor state, read by the DONOR's J-lens at layer 7:
+      rank Korea=8  top: Seoul, Korean, Japan, Japanese, ji, Hyundai, Korea, Koreans
+  rotated + scaled vector, read by the RECIPIENT's J-lens at layer 12:
+      rank Korea=9  rank Turkey=6141  top: Beijing, Confucian, Taiwanese, Taiwan, Jiang, Guang, Korean, Seoul
+  recipient's own state it replaces, read by the RECIPIENT's J-lens at layer 12:
+      rank Korea=259  rank Turkey=18  top: Turkish, Albanian, Istanbul, Ottoman, Turks, Kurdish, Muslim, Turk
+  cosine(rotated donor vector, recipient's own vector), both centered: 0.12
+
+[4] RECIPIENT smol360 AFTER THE SWAP
+  answer before: Ank 59%, Ant 12%, Istanbul 9%, Ad 5%, � 4%
+  answer after : Ank 88%, Istanbul 3%, Ant 2%, Y 2%, Ad 1%
+
+  J-lens at the city word 'Antalya' after the swap (layers before 12 are unchanged)
+ layer | rank Turkey    | rank Korea     | top J-lens words
+     2 | 38955          | 16460          | vera, iza, dont, ota, ova, ie
+     5 | 39343          | 20320          | dont, vera, ie, sper, hd, ova
+     8 | 886            | 787            | india, akistan, arab, ai, va, german
+    11 | 23             | 433            | Turkish, Istanbul, Ottoman, Turks, Albanian, Muslim
+    14 | 2429           | 7              | Beijing, Guang, Taiwan, Seoul, Yangtze, Shanghai
+    17 | 1938           | 8              | Beijing, Yangtze, Guang, Shanghai, Taiwan, Jiang
+    20 | 832            | 10             | Shanghai, Beijing, Taiwan, Yangtze, Taiwanese, Jiang
+    23 | 375            | 5              | Shanghai, Taiwan, Beijing, Seoul, Istanbul, Korea
+    26 | 141            | 36             | is, was, are, belongs, is, isn
+    29 | 192            | 577            | is, was, belongs, has, isn, is
+
+  J-lens at the last word 'is' (where the answer is produced) after the swap
+ layer | rank Turkey    | rank Korea     | rank Seoul     | top J-lens words
+     2 | 31638          | 42012          | 49067          | nt, lr, ometimes, cels, tk, everal
+     5 | 21887          | 27733          | 48747          | because, lr, cannot, rt, trees, rizes
+     8 | 7498           | 29269          | 48173          | ai, papill, rizes, apple, nt, american
+    11 | 2560           | 5479           | 37004          | countries, country, mathemat, imperialism, reason, water
+    14 | 204            | 1027           | 10058          | Landsat, UNESCO, Ukraine, tourist, tourism, government
+    17 | 127            | 405            | 864            | Ukraine, Kazakhstan, Belarus, Russia, Landsat, Ukrainian
+    20 | 102            | 194            | 558            | Belarus, Landsat, Belg, Kazakhstan, Russia, Ukrainian
+    23 | 129            | 114            | 119            | Rio, Warsaw, Brazil, Budapest, Lake, Kaz
+    26 | 473            | 208            | 5              | City, city, Budapest, Tokyo, Istanbul, Seoul
+    29 | 17             | 2660           | 85             | Ank, Istanbul, Athens, stanbul, Kem, Thessalon
+============================================================================================

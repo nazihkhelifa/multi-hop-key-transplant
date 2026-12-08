@@ -1,0 +1,6366 @@
+{
+ "qwen05": {
+  "0": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "1": {
+   "hit": 1,
+   "gen": " South Korea.\nThe mother tongue of John"
+  },
+  "2": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "3": {
+   "hit": 1,
+   "gen": " Helsinki.\nWhat is a summary of this"
+  },
+  "4": {
+   "hit": 1,
+   "gen": " Finnish.\nWhat is the correctly punctuated"
+  },
+  "5": {
+   "hit": 1,
+   "gen": " Delhi.\nNathuram Godse"
+  },
+  "6": {
+   "hit": 1,
+   "gen": " English.\nWhich of the following is true"
+  },
+  "7": {
+   "hit": 1,
+   "gen": " the United States.\nThe mother tongue of"
+  },
+  "8": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "9": {
+   "hit": 1,
+   "gen": " Oslo.\nWhat is the answer?\ncan"
+  },
+  "10": {
+   "hit": 0,
+   "gen": " English.\nWhat is the correctly punctuated"
+  },
+  "11": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "12": {
+   "hit": 1,
+   "gen": " Tehran.\nWhat is a summary of this"
+  },
+  "13": {
+   "hit": 1,
+   "gen": " Persian.\nAnswer:\nC\n\nThe main"
+  },
+  "14": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "15": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "16": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "17": {
+   "hit": 1,
+   "gen": " Berlin.\nThe capital of the United States"
+  },
+  "18": {
+   "hit": 1,
+   "gen": " German.\nWhat is the answer? English"
+  },
+  "19": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "20": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "21": {
+   "hit": 1,
+   "gen": " Spain.\nThe mother tongue of the author"
+  },
+  "22": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "23": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The U"
+  },
+  "24": {
+   "hit": 0,
+   "gen": " China.\nThe iPhone 6 was developed"
+  },
+  "25": {
+   "hit": 1,
+   "gen": " Sri Lanka.\nThe original language of The"
+  },
+  "26": {
+   "hit": 0,
+   "gen": " Germany.\nThe first computer was created by"
+  },
+  "27": {
+   "hit": 1,
+   "gen": " Rome.\nThe Parthenon is located"
+  },
+  "28": {
+   "hit": 1,
+   "gen": " Italian.\nWhat is the answer? English"
+  },
+  "29": {
+   "hit": 1,
+   "gen": " Japan.\nThe Lego brick was developed by"
+  },
+  "30": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "31": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "32": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "33": {
+   "hit": 0,
+   "gen": " the United States.\n\u7b54\u6848:\nC\n\n"
+  },
+  "34": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "35": {
+   "hit": 0,
+   "gen": " Kyoto.\nThe capital of the country whose"
+  },
+  "36": {
+   "hit": 1,
+   "gen": " Japanese.\nWhich of the following statements is"
+  },
+  "37": {
+   "hit": 0,
+   "gen": " Germany.\nThe first computer was created by"
+  },
+  "38": {
+   "hit": 0,
+   "gen": " Mumbai.\nWhich of the following statements is"
+  },
+  "39": {
+   "hit": 1,
+   "gen": " Hindi.\nWhat is a sentence that would"
+  },
+  "40": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "41": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe original language of The"
+  },
+  "42": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 95 was created"
+  },
+  "43": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "44": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 2000"
+  },
+  "45": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The U"
+  },
+  "46": {
+   "hit": 0,
+   "gen": " Canada.\nThe mother tongue of Jean-B"
+  },
+  "47": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "48": {
+   "hit": 1,
+   "gen": " Finland.\nThe original language of The Little"
+  },
+  "49": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "50": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "51": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the people"
+  },
+  "52": {
+   "hit": 1,
+   "gen": " Romania.\nThe mother tongue of the people"
+  },
+  "53": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "54": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "55": {
+   "hit": 1,
+   "gen": " France.\nWhat is the best answer to"
+  },
+  "56": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhat is a summary of this"
+  },
+  "57": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nB\n\nThe main"
+  },
+  "58": {
+   "hit": 1,
+   "gen": " Madrid.\nWhat is a summary of this"
+  },
+  "59": {
+   "hit": 1,
+   "gen": " Spanish.\nAnswer:\nB\n\nThe main"
+  },
+  "60": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "61": {
+   "hit": 1,
+   "gen": " Germany.\nThe answer is yes"
+  },
+  "62": {
+   "hit": 1,
+   "gen": " Germany.\n\u7b54\u6848:\nC\n\n\u5728\u4e0b\u5217"
+  },
+  "63": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "64": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "65": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "66": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "67": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "68": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "69": {
+   "hit": 1,
+   "gen": " Japanese.\nWhich of the following statements is"
+  },
+  "70": {
+   "hit": 0,
+   "gen": " Russia.\nThe original language of The U"
+  },
+  "71": {
+   "hit": 1,
+   "gen": " Warsaw.\nWhat is a sentence that would"
+  },
+  "72": {
+   "hit": 1,
+   "gen": " Polish.\nAnswer:\nC\n\nThe main"
+  },
+  "73": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "74": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "75": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was created by"
+  },
+  "76": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the President"
+  },
+  "77": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "78": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 7 was created by"
+  },
+  "79": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "80": {
+   "hit": 1,
+   "gen": " Mexico.\nThe original language of The Little"
+  },
+  "81": {
+   "hit": 0,
+   "gen": " Mumbai.\nWhich of the following statements is"
+  },
+  "82": {
+   "hit": 1,
+   "gen": " Hindi.\nWhich of the following statements is"
+  },
+  "83": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "84": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "85": {
+   "hit": 0,
+   "gen": " Canada.\nThe mother tongue of John Lennon"
+  },
+  "86": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "87": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhat is a summary of this"
+  },
+  "88": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nC\n\nThe main"
+  },
+  "89": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "90": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The Little"
+  },
+  "91": {
+   "hit": 1,
+   "gen": " New Delhi.\nThe capital of France is"
+  },
+  "92": {
+   "hit": 1,
+   "gen": " English.\nThe capital of the country whose"
+  },
+  "93": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe capital of the country whose"
+  },
+  "94": {
+   "hit": 1,
+   "gen": " Japanese.\nWhat is the answer? English"
+  },
+  "95": {
+   "hit": 0,
+   "gen": " Japan.\nThe Lego brick was developed by"
+  },
+  "96": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "97": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "98": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "99": {
+   "hit": 0,
+   "gen": " Brazil.\nThe mother tongue of the people"
+  },
+  "100": {
+   "hit": 1,
+   "gen": " the United States of America.\nThe original"
+  },
+  "101": {
+   "hit": 1,
+   "gen": " Delhi.\nWhat is the answer?\ncan"
+  },
+  "102": {
+   "hit": 1,
+   "gen": " Hindi.\nAnswer Choices: (A)"
+  },
+  "103": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "104": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of the people"
+  },
+  "105": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The U"
+  },
+  "106": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 95 was created"
+  },
+  "107": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "108": {
+   "hit": 1,
+   "gen": " Ankara.\nThe capital of the country is"
+  },
+  "109": {
+   "hit": 1,
+   "gen": " Turkish.\nWhat is the answer? English"
+  },
+  "110": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "111": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "112": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "113": {
+   "hit": 0,
+   "gen": " Canada.\nThe mother tongue of the author"
+  },
+  "114": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "115": {
+   "hit": 1,
+   "gen": " the United Kingdom.\nThe mother tongue of"
+  },
+  "116": {
+   "hit": 0,
+   "gen": " Hong Kong.\nThe original language of The"
+  },
+  "117": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "118": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nB\n\nThe main"
+  },
+  "119": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "120": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "121": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "122": {
+   "hit": 1,
+   "gen": " Madrid.\nThe Parthenon is located"
+  },
+  "123": {
+   "hit": 1,
+   "gen": " Spanish.\nWhat is the answer? English"
+  },
+  "124": {
+   "hit": 1,
+   "gen": " Brazil.\nThe original language of The U"
+  },
+  "125": {
+   "hit": 0,
+   "gen": " Argentina.\nThe original language of The U"
+  },
+  "126": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Yuli"
+  },
+  "127": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "128": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "129": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Charles Dickens"
+  },
+  "130": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "131": {
+   "hit": 1,
+   "gen": " England.\nWhat is the correct order of"
+  },
+  "132": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "133": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhat is a sentence that would"
+  },
+  "134": {
+   "hit": 1,
+   "gen": " Swedish.\nAnswer:\nA\n\nThe main"
+  },
+  "135": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "136": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "137": {
+   "hit": 0,
+   "gen": " Japan.\nThe original language of The Little"
+  },
+  "138": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "139": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "140": {
+   "hit": 0,
+   "gen": " Buenos Aires.\nThe Parthenon is"
+  },
+  "141": {
+   "hit": 1,
+   "gen": " Spanish.\nWhich of the following statements is"
+  },
+  "142": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "143": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "144": {
+   "hit": 1,
+   "gen": " Israel.\nThe original language of The U"
+  },
+  "145": {
+   "hit": 1,
+   "gen": " France.\n\u7b54\u6848:\nC\n\n\u5728\u4e0b\u5217"
+  },
+  "146": {
+   "hit": 0,
+   "gen": " Canada.\nThe original language of The Little"
+  },
+  "147": {
+   "hit": 1,
+   "gen": " Tehran.\nWhich of the following statements is"
+  },
+  "148": {
+   "hit": 0,
+   "gen": " Arabic.\nAnswer:\nD\n\nThe main"
+  },
+  "149": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "150": {
+   "hit": 0,
+   "gen": " Canada.\nThe first computer was created by"
+  },
+  "151": {
+   "hit": 0,
+   "gen": " Canada.\nThe first computer was developed by"
+  },
+  "152": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Charles de"
+  },
+  "153": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the President"
+  },
+  "154": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhich of the following statements is"
+  },
+  "155": {
+   "hit": 1,
+   "gen": " Swedish.\nAnswer:\nB\n\nThe main"
+  },
+  "156": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vl"
+  },
+  "157": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "158": {
+   "hit": 1,
+   "gen": " Bras\u00edlia.\nWhat is this text about"
+  },
+  "159": {
+   "hit": 1,
+   "gen": " Portuguese.\nAnswer:\nC\n\nThe main"
+  },
+  "160": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The U"
+  },
+  "161": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "162": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "163": {
+   "hit": 1,
+   "gen": " Tehran.\nWhich of the following statements is"
+  },
+  "164": {
+   "hit": 0,
+   "gen": " Arabic.\nWhat is a sentence that would"
+  },
+  "165": {
+   "hit": 1,
+   "gen": " Japan.\nThe Lego brick was developed by"
+  },
+  "166": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "167": {
+   "hit": 1,
+   "gen": " Taipei.\nWhich of the following statements is"
+  },
+  "168": {
+   "hit": 1,
+   "gen": " Chinese.\nWhich of the following statements is"
+  },
+  "169": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "170": {
+   "hit": 0,
+   "gen": " Sweden.\nThe Lego brick was created by"
+  },
+  "171": {
+   "hit": 1,
+   "gen": " Sri Lanka.\nThe original language of The"
+  },
+  "172": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "173": {
+   "hit": 1,
+   "gen": " Rome.\nThe Parthenon is located"
+  },
+  "174": {
+   "hit": 0,
+   "gen": " English.\nThe Parthenon is located"
+  },
+  "175": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The U"
+  },
+  "176": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "177": {
+   "hit": 0,
+   "gen": " Belgium.\nThe mother tongue of John Lennon"
+  },
+  "178": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "179": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nC\n\nThe main"
+  },
+  "180": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "181": {
+   "hit": 1,
+   "gen": " Mexico.\nThe original language of The U"
+  },
+  "182": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of the author"
+  },
+  "183": {
+   "hit": 1,
+   "gen": " the United Kingdom.\nWhat is the best"
+  },
+  "184": {
+   "hit": 0,
+   "gen": " Morocco.\nThe mother tongue of the author"
+  },
+  "185": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "186": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The U"
+  },
+  "187": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "188": {
+   "hit": 0,
+   "gen": " China.\nThe iPhone 5 was developed"
+  },
+  "189": {
+   "hit": 0,
+   "gen": " France.\nThe Lego brick was created by"
+  },
+  "190": {
+   "hit": 1,
+   "gen": " China.\nThe original language of The U"
+  },
+  "191": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "192": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "193": {
+   "hit": 1,
+   "gen": " Japanese.\nWhich of the following statements is"
+  },
+  "194": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "195": {
+   "hit": 1,
+   "gen": " Delhi.\nWhich of the following statements is"
+  },
+  "196": {
+   "hit": 1,
+   "gen": " English.\nWhich of the following is true"
+  },
+  "197": {
+   "hit": 1,
+   "gen": " Italy.\nThe original language of The U"
+  },
+  "198": {
+   "hit": 1,
+   "gen": " Moscow.\nThe capital of the United States"
+  },
+  "199": {
+   "hit": 1,
+   "gen": " Russian.\nWhat is the answer? English"
+  },
+  "200": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe original language of The"
+  },
+  "201": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "202": {
+   "hit": 0,
+   "gen": " France.\nWhat is the best answer to"
+  },
+  "203": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "204": {
+   "hit": 0,
+   "gen": " France.\nThe iPhone 4 was created"
+  },
+  "205": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "206": {
+   "hit": 0,
+   "gen": " Canada.\nThe original language of The U"
+  },
+  "207": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "208": {
+   "hit": 0,
+   "gen": " Germany.\nThe first computer was created by"
+  },
+  "209": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "210": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "211": {
+   "hit": 1,
+   "gen": " Japanese.\n\u7b54\u6848:\nC\n\n\u4e0b\u5217\u5173\u4e8e"
+  },
+  "212": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "213": {
+   "hit": 0,
+   "gen": " Brazil.\nThe original language of The U"
+  },
+  "214": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the Queen"
+  },
+  "215": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "216": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "217": {
+   "hit": 1,
+   "gen": " Paris.\nWhat is a summary of this"
+  },
+  "218": {
+   "hit": 1,
+   "gen": " French.\n\u7b54\u6848:\nC\n\n\u5728\u4e0b\u5217"
+  },
+  "219": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "220": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe capital of the United States"
+  },
+  "221": {
+   "hit": 1,
+   "gen": " Japanese.\nWhich of the following statements is"
+  },
+  "222": {
+   "hit": 0,
+   "gen": " Australia.\nThe original language of The Little"
+  },
+  "223": {
+   "hit": 0,
+   "gen": " Canada.\nThe first computer was created by"
+  },
+  "224": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "225": {
+   "hit": 1,
+   "gen": " Japan.\nThe mother tongue of the author"
+  },
+  "226": {
+   "hit": 1,
+   "gen": " England.\nThe mother tongue of the author"
+  },
+  "227": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The U"
+  },
+  "228": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "229": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "230": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "231": {
+   "hit": 1,
+   "gen": " the United Kingdom.\nThe original language of"
+  },
+  "232": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "233": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The U"
+  },
+  "234": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "235": {
+   "hit": 0,
+   "gen": " France.\nThe iPhone 5 was created"
+  },
+  "236": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the Queen"
+  },
+  "237": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Alexander Le"
+  },
+  "238": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "239": {
+   "hit": 0,
+   "gen": " Tel Aviv.\nWhat is a summary of"
+  },
+  "240": {
+   "hit": 1,
+   "gen": " Hebrew.\nWhat is the answer?\nGreek"
+  },
+  "241": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "242": {
+   "hit": 0,
+   "gen": " Italy.\nThe mother tongue of the author"
+  },
+  "243": {
+   "hit": 1,
+   "gen": " Bucharest.\nWhat is the answer?\n"
+  },
+  "244": {
+   "hit": 1,
+   "gen": " Romanian.\nWhat is the correctly punctuated"
+  },
+  "245": {
+   "hit": 1,
+   "gen": " Rome.\nThe Parthenon is located"
+  },
+  "246": {
+   "hit": 1,
+   "gen": " Italian.\nThe United States is located in"
+  },
+  "247": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "248": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "249": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "250": {
+   "hit": 1,
+   "gen": " Brasilia.\nWhat is the answer?\n"
+  },
+  "251": {
+   "hit": 1,
+   "gen": " Portuguese.\n\u7b54\u6848:\nC\n\n\u4e0b\u5217\u5173\u4e8e"
+  },
+  "252": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "253": {
+   "hit": 1,
+   "gen": " Spain.\nWhat is the best answer to"
+  },
+  "254": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "255": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "256": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "257": {
+   "hit": 1,
+   "gen": " Helsinki.\nWhich of the following statements is"
+  },
+  "258": {
+   "hit": 1,
+   "gen": " Finnish.\nWhat is the correctly punctuated"
+  },
+  "259": {
+   "hit": 1,
+   "gen": " the United States.\nThe original language of"
+  },
+  "260": {
+   "hit": 1,
+   "gen": " Delhi.\nWhich of the following statements is"
+  },
+  "261": {
+   "hit": 1,
+   "gen": " Hindi.\nAnswer Choices: (A)"
+  },
+  "262": {
+   "hit": 0,
+   "gen": " Australia.\nThe original language of The Little"
+  },
+  "263": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "264": {
+   "hit": 1,
+   "gen": " Oslo.\nThe capital of the United States"
+  },
+  "265": {
+   "hit": 1,
+   "gen": " Norwegian.\nWhat is the answer? English"
+  },
+  "266": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "267": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was created by"
+  },
+  "268": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "269": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "270": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "271": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "272": {
+   "hit": 0,
+   "gen": " Italy.\nThe mother tongue of the people"
+  },
+  "273": {
+   "hit": 1,
+   "gen": " Japan.\nThe Lego brick was created by"
+  },
+  "274": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "275": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "276": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "277": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nB\n\nThe main"
+  },
+  "278": {
+   "hit": 1,
+   "gen": " Russia.\nThe original language of The U"
+  },
+  "279": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "280": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "281": {
+   "hit": 1,
+   "gen": " France.\nWhat is the best answer to"
+  },
+  "282": {
+   "hit": 1,
+   "gen": " Tehran.\nWhat is a summary of this"
+  },
+  "283": {
+   "hit": 0,
+   "gen": " Arabic.\nWhat is a sentence that would"
+  },
+  "284": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Yves"
+  },
+  "285": {
+   "hit": 1,
+   "gen": " Buenos Aires.\nThe United States is located"
+  },
+  "286": {
+   "hit": 1,
+   "gen": " Spanish.\nThe United States is located in"
+  },
+  "287": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "288": {
+   "hit": 1,
+   "gen": " Warsaw.\nWhat is a summary of this"
+  },
+  "289": {
+   "hit": 1,
+   "gen": " Polish.\nWhat is a paragraph summarizing"
+  },
+  "290": {
+   "hit": 1,
+   "gen": " Sweden.\nThe mother tongue of the author"
+  },
+  "291": {
+   "hit": 1,
+   "gen": " Brasilia.\nThe United States is located"
+  },
+  "292": {
+   "hit": 1,
+   "gen": " Portuguese.\nThe United States is located in"
+  },
+  "293": {
+   "hit": 0,
+   "gen": " Canada.\nThe first computer was created by"
+  },
+  "294": {
+   "hit": 0,
+   "gen": " France.\nRabih Alamedd"
+  },
+  "295": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "296": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "297": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "298": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the President"
+  },
+  "299": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the people"
+  },
+  "300": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "301": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "302": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "303": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "304": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "305": {
+   "hit": 0,
+   "gen": " England.\nThe original language of The Lord"
+  },
+  "306": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "307": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the President"
+  },
+  "308": {
+   "hit": 0,
+   "gen": " Nagoya.\nThe Parthenon is"
+  },
+  "309": {
+   "hit": 1,
+   "gen": " Japanese.\nThe United States is located in"
+  },
+  "310": {
+   "hit": 1,
+   "gen": " Rome.\nWhich of the following is true"
+  },
+  "311": {
+   "hit": 1,
+   "gen": " Italian.\nWhat was the first country to"
+  },
+  "312": {
+   "hit": 0,
+   "gen": " Peru.\nThe mother tongue of the author"
+  },
+  "313": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "314": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "315": {
+   "hit": 0,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "316": {
+   "hit": 0,
+   "gen": " Canada.\nThe original language of The Little"
+  },
+  "317": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhich of the following statements is"
+  },
+  "318": {
+   "hit": 1,
+   "gen": " Swedish.\nAnswer:\nB\n\nThe main"
+  },
+  "319": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "320": {
+   "hit": 0,
+   "gen": " Moncton.\nThe Parthenon"
+  },
+  "321": {
+   "hit": 1,
+   "gen": " English.\nWhich of the following statements is"
+  },
+  "322": {
+   "hit": 1,
+   "gen": " Bucharest.\nWhat is the answer?\n"
+  },
+  "323": {
+   "hit": 1,
+   "gen": " Romanian.\n\u7b54\u6848:\nABC\n\n\u4e0b\u5217\u5173\u4e8e"
+  },
+  "324": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "325": {
+   "hit": 1,
+   "gen": " France.\nWhat is the best answer to"
+  },
+  "326": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was created by"
+  },
+  "327": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "328": {
+   "hit": 1,
+   "gen": " Tehran.\nWhich of the following statements is"
+  },
+  "329": {
+   "hit": 0,
+   "gen": " English.\nAnswer:\nA\n\nThe main"
+  },
+  "330": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "331": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "332": {
+   "hit": 0,
+   "gen": " Eupen.\nThe Parthenon"
+  },
+  "333": {
+   "hit": 1,
+   "gen": " French.\nWhat is the answer? English"
+  },
+  "334": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "335": {
+   "hit": 1,
+   "gen": " Warsaw.\nWhat is a summary of this"
+  },
+  "336": {
+   "hit": 1,
+   "gen": " Polish.\nAnswer:\nC\n\nThe main"
+  },
+  "337": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe capital of the country is"
+  },
+  "338": {
+   "hit": 1,
+   "gen": " Japanese.\nWhat is the answer? English"
+  },
+  "339": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "340": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "341": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "342": {
+   "hit": 1,
+   "gen": " Greece.\nThe mother tongue of John Lennon"
+  },
+  "343": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-L"
+  },
+  "344": {
+   "hit": 0,
+   "gen": " Germany.\nThe first computer was created by"
+  },
+  "345": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "346": {
+   "hit": 1,
+   "gen": " Spain.\nThe original language of The U"
+  },
+  "347": {
+   "hit": 0,
+   "gen": " India.\nThe original language of The Little"
+  },
+  "348": {
+   "hit": 1,
+   "gen": " Madrid.\nThe capital of the United States"
+  },
+  "349": {
+   "hit": 1,
+   "gen": " Spanish.\nThe United States is located in"
+  },
+  "350": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhat is a summary of this"
+  },
+  "351": {
+   "hit": 1,
+   "gen": " Swedish.\nWhat is a sentence that would"
+  },
+  "352": {
+   "hit": 1,
+   "gen": " Italy.\nThe answer is Italy.\nQ"
+  },
+  "353": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "354": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following is a"
+  },
+  "355": {
+   "hit": 1,
+   "gen": " Japanese.\nWhich of the following is true"
+  },
+  "356": {
+   "hit": 1,
+   "gen": " the Netherlands.\nWhat is the best answer"
+  },
+  "357": {
+   "hit": 0,
+   "gen": " Rio de Janeiro.\nThe Taj Mahal"
+  },
+  "358": {
+   "hit": 1,
+   "gen": " Portuguese.\nWhich of the following statements is"
+  },
+  "359": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "360": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "361": {
+   "hit": 0,
+   "gen": " Sweden.\nThe Lego brick was created by"
+  },
+  "362": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "363": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The U"
+  },
+  "364": {
+   "hit": 1,
+   "gen": " Cairo.\nWhich of the following statements is"
+  },
+  "365": {
+   "hit": 1,
+   "gen": " Arabic.\nWhich of the following statements is"
+  },
+  "366": {
+   "hit": 1,
+   "gen": " Warsaw.\nThe capital of the United States"
+  },
+  "367": {
+   "hit": 1,
+   "gen": " Polish.\nWhich of the following statements is"
+  },
+  "368": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 95 was developed"
+  },
+  "369": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "370": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "371": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nC\n\nThe main"
+  },
+  "372": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "373": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "374": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-B"
+  },
+  "375": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "376": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "377": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "378": {
+   "hit": 0,
+   "gen": " Germany.\nWindows Media Video was created by"
+  },
+  "379": {
+   "hit": 1,
+   "gen": " Delhi.\nWhich of the following is true"
+  },
+  "380": {
+   "hit": 1,
+   "gen": " Hindi.\nWhich of the following is true"
+  },
+  "381": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "382": {
+   "hit": 0,
+   "gen": " Oslo.\nThe Parthenon is located"
+  },
+  "383": {
+   "hit": 1,
+   "gen": " Swedish.\nThe Parthenon is located"
+  },
+  "384": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "385": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "386": {
+   "hit": 0,
+   "gen": " Sweden.\nThe Lego brick was created by"
+  },
+  "387": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The U"
+  },
+  "388": {
+   "hit": 1,
+   "gen": " Oslo.\nWhat is the answer?\ncan"
+  },
+  "389": {
+   "hit": 1,
+   "gen": " Norwegian.\nWhat is the answer?\nN"
+  },
+  "390": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "391": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the President"
+  },
+  "392": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "393": {
+   "hit": 1,
+   "gen": " the United States.\nAnswer: B\n\n"
+  },
+  "394": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "395": {
+   "hit": 1,
+   "gen": " Japanese.\nWhich of the following statements is"
+  },
+  "396": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "397": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "398": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Umb"
+  },
+  "399": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "400": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "401": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "402": {
+   "hit": 0,
+   "gen": " Sweden.\nThe Lego brick was created by"
+  },
+  "403": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "404": {
+   "hit": 0,
+   "gen": " France.\nThe iPhone 4S was"
+  },
+  "405": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 7 was created by"
+  },
+  "406": {
+   "hit": 0,
+   "gen": " South Africa.\nThe original language of The"
+  },
+  "407": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "408": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "409": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "410": {
+   "hit": 1,
+   "gen": " Finland.\nThe original language of The Little"
+  },
+  "411": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "412": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "413": {
+   "hit": 0,
+   "gen": " Canada.\nThe mother tongue of the author"
+  },
+  "414": {
+   "hit": 1,
+   "gen": " Japan.\nThe Lego brick was developed by"
+  },
+  "415": {
+   "hit": 1,
+   "gen": " the United States.\nThe mother tongue of"
+  },
+  "416": {
+   "hit": 1,
+   "gen": " France.\n\u7b54\u6848:\nC\n\n\u5728\u4e0b\u5217"
+  },
+  "417": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "418": {
+   "hit": 0,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "419": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "420": {
+   "hit": 0,
+   "gen": " St. Petersburg.\nThe Great Wall of"
+  },
+  "421": {
+   "hit": 0,
+   "gen": " Russian.\nWhich of the following statements is"
+  },
+  "422": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of S\u00f8"
+  },
+  "423": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "424": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "425": {
+   "hit": 0,
+   "gen": " Sweden.\nWindows 95 was created"
+  },
+  "426": {
+   "hit": 1,
+   "gen": " Islamabad.\nThe capital of the country whose"
+  },
+  "427": {
+   "hit": 1,
+   "gen": " English.\nWhich of the following statements is"
+  },
+  "428": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "429": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "430": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the President"
+  },
+  "431": {
+   "hit": 1,
+   "gen": " Paris.\nWhich of the following is true"
+  },
+  "432": {
+   "hit": 1,
+   "gen": " French.\nWhat was the first country to"
+  },
+  "433": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "434": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "435": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "436": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "437": {
+   "hit": 1,
+   "gen": " England.\nWhat is the best answer to"
+  },
+  "438": {
+   "hit": 0,
+   "gen": " China.\nThe iPhone 4S was"
+  },
+  "439": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "440": {
+   "hit": 1,
+   "gen": " Warsaw.\nWhich of the following statements is"
+  },
+  "441": {
+   "hit": 0,
+   "gen": " English.\nAnswer:\nA\n\nThe main"
+  },
+  "442": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was developed by"
+  },
+  "443": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "444": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was developed by"
+  },
+  "445": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "446": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "447": {
+   "hit": 0,
+   "gen": " Lahore.\nWhat is the answer?\ncan"
+  },
+  "448": {
+   "hit": 1,
+   "gen": " Urdu.\nAnswer Choices: (A)"
+  },
+  "449": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The U"
+  },
+  "450": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was created by"
+  },
+  "451": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "452": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "453": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the Queen"
+  },
+  "454": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "455": {
+   "hit": 0,
+   "gen": " Argentina.\nThe original language of The Little"
+  },
+  "456": {
+   "hit": 1,
+   "gen": " Germany.\nThe mother tongue of the author"
+  },
+  "457": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "458": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "459": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "460": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone was"
+  },
+  "461": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the man"
+  },
+  "462": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "463": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "464": {
+   "hit": 1,
+   "gen": " Berlin.\nThe Parthenon is located"
+  },
+  "465": {
+   "hit": 1,
+   "gen": " German.\nWhat is the answer? English"
+  },
+  "466": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-"
+  },
+  "467": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "468": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "469": {
+   "hit": 0,
+   "gen": " Mumbai.\nWhich of the following statements is"
+  },
+  "470": {
+   "hit": 1,
+   "gen": " Hindi.\nAnswer:\nB\n\nThe main"
+  },
+  "471": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "472": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe capital of the country is"
+  },
+  "473": {
+   "hit": 1,
+   "gen": " Japanese.\nThe capital of the country is"
+  },
+  "474": {
+   "hit": 1,
+   "gen": " Delhi.\nWhich of the following statements is"
+  },
+  "475": {
+   "hit": 1,
+   "gen": " English.\nWhich of the following statements is"
+  },
+  "476": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "477": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-B"
+  },
+  "478": {
+   "hit": 1,
+   "gen": " the United Kingdom.\nThe original language of"
+  },
+  "479": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "480": {
+   "hit": 0,
+   "gen": " New Zealand.\nWhat is the best answer"
+  },
+  "481": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "482": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "483": {
+   "hit": 1,
+   "gen": " Italy.\nThe original language of The U"
+  },
+  "484": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "485": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "486": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "487": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "488": {
+   "hit": 0,
+   "gen": " Ukraine.\nThe mother tongue of Yves"
+  },
+  "489": {
+   "hit": 1,
+   "gen": " Germany.\nThe original language of The U"
+  },
+  "490": {
+   "hit": 0,
+   "gen": " Mumbai.\nWhich of the following is true"
+  },
+  "491": {
+   "hit": 1,
+   "gen": " English.\nWhich of the following is true"
+  },
+  "492": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "493": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "494": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "495": {
+   "hit": 1,
+   "gen": " Sri Lanka.\nThe original language of The"
+  },
+  "496": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 2000"
+  },
+  "497": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "498": {
+   "hit": 1,
+   "gen": " the United Kingdom.\nThe answer is Canada"
+  },
+  "499": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was created by"
+  },
+  "500": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "501": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "502": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was developed by"
+  },
+  "503": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe original language of The"
+  },
+  "504": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "505": {
+   "hit": 0,
+   "gen": " Romania.\nThe original language of The U"
+  },
+  "506": {
+   "hit": 1,
+   "gen": " England.\nWhat is the best answer to"
+  },
+  "507": {
+   "hit": 1,
+   "gen": " Baghdad.\nWhich of the following statements is"
+  },
+  "508": {
+   "hit": 0,
+   "gen": " English.\nWhat is the answer? English"
+  },
+  "509": {
+   "hit": 1,
+   "gen": " England.\nThe mother tongue of John Milton"
+  },
+  "510": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "511": {
+   "hit": 1,
+   "gen": " England.\nWhat is the correct order of"
+  },
+  "512": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "513": {
+   "hit": 0,
+   "gen": " Islamabad.\nAnswer:\nB\n\nThe main"
+  },
+  "514": {
+   "hit": 0,
+   "gen": " English.\nAnswer:\nB\n\nThe main"
+  },
+  "515": {
+   "hit": 0,
+   "gen": " Senegal.\nThe mother tongue of the"
+  },
+  "516": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "517": {
+   "hit": 1,
+   "gen": " Paris.\nWhich of the following statements is"
+  },
+  "518": {
+   "hit": 1,
+   "gen": " French.\nWhich of the following is true"
+  },
+  "519": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "520": {
+   "hit": 1,
+   "gen": " Paris.\nWhat is a sentence that would"
+  },
+  "521": {
+   "hit": 1,
+   "gen": " French.\nAnswer:\nA\n\nThe main"
+  },
+  "522": {
+   "hit": 0,
+   "gen": " Scotland.\nThe original language of The Little"
+  },
+  "523": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhich country is the capital of"
+  },
+  "524": {
+   "hit": 1,
+   "gen": " Swedish.\nWhat is a sentence that would"
+  },
+  "525": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The U"
+  },
+  "526": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "527": {
+   "hit": 1,
+   "gen": " Helsinki.\nWhat is a summary of this"
+  },
+  "528": {
+   "hit": 1,
+   "gen": " Finnish.\nAnswer:\nA\n\nThe main"
+  },
+  "529": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "530": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 10 was created"
+  },
+  "531": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "532": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "533": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "534": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was developed by"
+  },
+  "535": {
+   "hit": 1,
+   "gen": " Israel.\nThe original language of The Voice"
+  },
+  "536": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "537": {
+   "hit": 0,
+   "gen": " Mumbai.\nWhich of the following statements is"
+  },
+  "538": {
+   "hit": 1,
+   "gen": " Hindi.\nAnswer:\nC\n\nThe main"
+  },
+  "539": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the American"
+  },
+  "540": {
+   "hit": 1,
+   "gen": " South Korea.\nThe mother tongue of S"
+  },
+  "541": {
+   "hit": 0,
+   "gen": " Germany.\nThe mother tongue of Jules"
+  },
+  "542": {
+   "hit": 0,
+   "gen": " Canada.\nThe first iPhone was created by"
+  },
+  "543": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "544": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "545": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "546": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the people"
+  },
+  "547": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "548": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "549": {
+   "hit": 1,
+   "gen": " the United Kingdom.\nWhat is the correct"
+  },
+  "550": {
+   "hit": 1,
+   "gen": " Rome.\nWhat is a summary of this"
+  },
+  "551": {
+   "hit": 1,
+   "gen": " Italian.\nWhat is the answer?\nEnglish"
+  },
+  "552": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The U"
+  },
+  "553": {
+   "hit": 1,
+   "gen": " Japan.\nThe Lego brick was developed by"
+  },
+  "554": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "555": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "556": {
+   "hit": 1,
+   "gen": " England.\nWhat is the correct order of"
+  },
+  "557": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "558": {
+   "hit": 1,
+   "gen": " Japan.\nThe Lego brick was developed by"
+  },
+  "559": {
+   "hit": 0,
+   "gen": " India.\nThe original language of The U"
+  },
+  "560": {
+   "hit": 0,
+   "gen": " Canberra.\nThe capital of the country is"
+  },
+  "561": {
+   "hit": 0,
+   "gen": " English.\nThe Parthenon is located"
+  },
+  "562": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of the author"
+  },
+  "563": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "564": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "565": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the people"
+  },
+  "566": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "567": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "568": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of the people"
+  },
+  "569": {
+   "hit": 0,
+   "gen": " Australia.\nThe original language of The Little"
+  },
+  "570": {
+   "hit": 0,
+   "gen": " Mumbai.\nWhich of the following statements is"
+  },
+  "571": {
+   "hit": 1,
+   "gen": " English.\nAnswer Choices: (A)"
+  },
+  "572": {
+   "hit": 0,
+   "gen": " Canada.\nThe original language of The Little"
+  },
+  "573": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "574": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "575": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "576": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nB\n\nThe main"
+  },
+  "577": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The U"
+  },
+  "578": {
+   "hit": 0,
+   "gen": " Italy.\nThe mother tongue of the author"
+  },
+  "579": {
+   "hit": 1,
+   "gen": " Germany.\nThe original language of The New"
+  },
+  "580": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "581": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the President"
+  },
+  "582": {
+   "hit": 0,
+   "gen": " Italy.\nThe original language of The Little"
+  },
+  "583": {
+   "hit": 0,
+   "gen": " Colombia.\nThe mother tongue of the Queen"
+  },
+  "584": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "585": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nC\n\nThe main"
+  },
+  "586": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "587": {
+   "hit": 1,
+   "gen": " Japanese.\nAnswer:\nB\n\nThe main"
+  },
+  "588": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "589": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "590": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "591": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "592": {
+   "hit": 1,
+   "gen": " Sri Lanka.\nThe original language of The"
+  },
+  "593": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following is true"
+  },
+  "594": {
+   "hit": 0,
+   "gen": " English.\nWhat is the answer? English"
+  },
+  "595": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhich of the following statements is"
+  },
+  "596": {
+   "hit": 1,
+   "gen": " Japanese.\nWhich of the following statements is"
+  },
+  "597": {
+   "hit": 1,
+   "gen": " Iran.\nThe original language of The U"
+  },
+  "598": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhich of the following statements is"
+  },
+  "599": {
+   "hit": 1,
+   "gen": " Swedish.\nAnswer:\nC\n\nThe main"
+  },
+  "600": {
+   "hit": 1,
+   "gen": " Bangkok.\nThe Nile River is located in"
+  },
+  "601": {
+   "hit": 1,
+   "gen": " Thai.\nThe Nile River is located in"
+  },
+  "602": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "603": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "604": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "605": {
+   "hit": 0,
+   "gen": " Nepal.\nThe original language of The U"
+  },
+  "606": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the people"
+  },
+  "607": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 95 was created"
+  },
+  "608": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The U"
+  },
+  "609": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "610": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "611": {
+   "hit": 1,
+   "gen": " Dublin.\nThe Parthenon is located"
+  },
+  "612": {
+   "hit": 1,
+   "gen": " English.\nThe Parthenon is located"
+  },
+  "613": {
+   "hit": 0,
+   "gen": " Germany.\nThe mother tongue of the author"
+  },
+  "614": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "615": {
+   "hit": 1,
+   "gen": " France.\nWhat is the best answer to"
+  },
+  "616": {
+   "hit": 1,
+   "gen": " Germany.\n\u7b54\u6848:\nC\n\n\u5728\u4e0b\u5217"
+  },
+  "617": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone was"
+  },
+  "618": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "619": {
+   "hit": 1,
+   "gen": " Spain.\nWhat is the best answer to"
+  },
+  "620": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "621": {
+   "hit": 1,
+   "gen": " Spain.\nThe original language of The U"
+  },
+  "622": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The Little"
+  },
+  "623": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "624": {
+   "hit": 1,
+   "gen": " Nairobi.\nThe capital of the United States"
+  },
+  "625": {
+   "hit": 1,
+   "gen": " English.\nWhat is the answer? English"
+  },
+  "626": {
+   "hit": 0,
+   "gen": " New Zealand.\nWhat is the best answer"
+  },
+  "627": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "628": {
+   "hit": 0,
+   "gen": " France.\nWhat is the best answer to"
+  },
+  "629": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "630": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "631": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The U"
+  },
+  "632": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "633": {
+   "hit": 0,
+   "gen": " Germany.\nThe first computer was created by"
+  },
+  "634": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "635": {
+   "hit": 1,
+   "gen": " the United States.\nThe first computer was"
+  },
+  "636": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "637": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "638": {
+   "hit": 1,
+   "gen": " Israel.\nWhich of the following statements is"
+  },
+  "639": {
+   "hit": 1,
+   "gen": " Serbia.\nThe mother tongue of the President"
+  },
+  "640": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "641": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "642": {
+   "hit": 1,
+   "gen": " Russia.\nWhat is the best answer to"
+  },
+  "643": {
+   "hit": 1,
+   "gen": " Helsinki.\nWhich of the following statements is"
+  },
+  "644": {
+   "hit": 1,
+   "gen": " Finnish.\nWhich of the following is true"
+  },
+  "645": {
+   "hit": 1,
+   "gen": " Helsinki.\nWhich of the following statements is"
+  },
+  "646": {
+   "hit": 1,
+   "gen": " Finnish.\nAnswer:\nB\n\nThe main"
+  },
+  "647": {
+   "hit": 1,
+   "gen": " Japan.\nThe Lego brick was developed by"
+  },
+  "648": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "649": {
+   "hit": 1,
+   "gen": " Sri Lanka.\nThe original language of The"
+  },
+  "650": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "651": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "652": {
+   "hit": 0,
+   "gen": " Rome.\nWhat was the capital of the"
+  },
+  "653": {
+   "hit": 0,
+   "gen": " English.\n\u7b54\u6848:\nA\n\nThe first"
+  },
+  "654": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhich of the following statements is"
+  },
+  "655": {
+   "hit": 1,
+   "gen": " Swedish.\nWhich of the following statements is"
+  },
+  "656": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "657": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was created by"
+  },
+  "658": {
+   "hit": 1,
+   "gen": " the United States.\nThe mother tongue of"
+  },
+  "659": {
+   "hit": 1,
+   "gen": " Israel.\nWhat is the best answer to"
+  },
+  "660": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "661": {
+   "hit": 0,
+   "gen": " Athens.\nWhich of the following is true"
+  },
+  "662": {
+   "hit": 0,
+   "gen": " English.\nWhich of the following is true"
+  },
+  "663": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the Queen"
+  },
+  "664": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of the author"
+  },
+  "665": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was created by"
+  },
+  "666": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "667": {
+   "hit": 1,
+   "gen": " Japan.\nThe Lego brick was developed by"
+  },
+  "668": {
+   "hit": 1,
+   "gen": " Warsaw.\nWhich of the following statements is"
+  },
+  "669": {
+   "hit": 1,
+   "gen": " Polish.\nWhich of the following statements is"
+  },
+  "670": {
+   "hit": 0,
+   "gen": " Canada.\nThe mother tongue of Yv"
+  },
+  "671": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "672": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of the author"
+  },
+  "673": {
+   "hit": 0,
+   "gen": " Mumbai.\nWhich of the following statements is"
+  },
+  "674": {
+   "hit": 1,
+   "gen": " Hindi.\nAnswer Choices: (A)"
+  },
+  "675": {
+   "hit": 1,
+   "gen": " Tehran.\nWhich of the following statements is"
+  },
+  "676": {
+   "hit": 0,
+   "gen": " Arabic.\nAnswer:\nC\n\nThe main"
+  },
+  "677": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the Queen"
+  },
+  "678": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone was"
+  },
+  "679": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe original language of The"
+  },
+  "680": {
+   "hit": 1,
+   "gen": " Delhi.\nWhich of the following statements is"
+  },
+  "681": {
+   "hit": 1,
+   "gen": " Hindi.\nAnswer Choices: (A)"
+  },
+  "682": {
+   "hit": 1,
+   "gen": " Warsaw.\nWhat is a summary of this"
+  },
+  "683": {
+   "hit": 1,
+   "gen": " Polish.\nAnswer:\nC\n\nThe main"
+  },
+  "684": {
+   "hit": 1,
+   "gen": " Sri Lanka.\nThe original language of The"
+  },
+  "685": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "686": {
+   "hit": 1,
+   "gen": " England.\nWhat is the correct order of"
+  },
+  "687": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "688": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhich of the following statements is"
+  },
+  "689": {
+   "hit": 1,
+   "gen": " Swedish.\nWhat is a sentence that would"
+  },
+  "690": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "691": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was created by"
+  },
+  "692": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-L"
+  },
+  "693": {
+   "hit": 0,
+   "gen": " Rio de Janeiro.\nWhich of the following"
+  },
+  "694": {
+   "hit": 1,
+   "gen": " Portuguese.\nWhich of the following statements is"
+  },
+  "695": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "696": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "697": {
+   "hit": 0,
+   "gen": " Australia.\nThe original language of The Big"
+  },
+  "698": {
+   "hit": 0,
+   "gen": " Kota Kinabalu.\nThe capital of"
+  },
+  "699": {
+   "hit": 0,
+   "gen": " English.\nThe Parthenon is located"
+  },
+  "700": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "701": {
+   "hit": 0,
+   "gen": " Kolkata.\nWhat is the answer?\ncan"
+  },
+  "702": {
+   "hit": 1,
+   "gen": " Hindi.\nAnswer Choices: (A)"
+  },
+  "703": {
+   "hit": 1,
+   "gen": " France.\nWhat is the best answer to"
+  },
+  "704": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "705": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "706": {
+   "hit": 0,
+   "gen": " Kazakhstan.\nThe original language of The U"
+  },
+  "707": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "708": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "709": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The Little"
+  },
+  "710": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "711": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "712": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "713": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "714": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "715": {
+   "hit": 1,
+   "gen": " Spain.\nThe original language of The U"
+  },
+  "716": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the people"
+  },
+  "717": {
+   "hit": 1,
+   "gen": " Sweden.\nThe original language of The New"
+  },
+  "718": {
+   "hit": 1,
+   "gen": " Brazil.\nThe original language of The Little"
+  },
+  "719": {
+   "hit": 0,
+   "gen": " Canada.\nThe Lego brick was created by"
+  },
+  "720": {
+   "hit": 1,
+   "gen": " Helsinki.\nWhat is the answer?\nN"
+  },
+  "721": {
+   "hit": 1,
+   "gen": " Finnish.\nWhat is the answer?\nN"
+  },
+  "722": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "723": {
+   "hit": 1,
+   "gen": " Tokyo.\nWhat's the best answer to"
+  },
+  "724": {
+   "hit": 1,
+   "gen": " Japanese.\nWhat is the answer?\nN"
+  },
+  "725": {
+   "hit": 0,
+   "gen": " Canada.\nThe original language of The Little"
+  },
+  "726": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "727": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "728": {
+   "hit": 1,
+   "gen": " Ankara.\nWhich of the following statements is"
+  },
+  "729": {
+   "hit": 1,
+   "gen": " Turkish.\nAnswer:\nC\n\nThe main"
+  },
+  "730": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "731": {
+   "hit": 0,
+   "gen": " Istanbul.\nWhich of the following statements is"
+  },
+  "732": {
+   "hit": 1,
+   "gen": " Turkish.\nWhich of the following statements is"
+  },
+  "733": {
+   "hit": 0,
+   "gen": " China.\nThe first iPhone was developed by"
+  },
+  "734": {
+   "hit": 0,
+   "gen": " Germany.\nWindows Phone was created by a"
+  },
+  "735": {
+   "hit": 1,
+   "gen": " the United States.\nThe original language of"
+  },
+  "736": {
+   "hit": 0,
+   "gen": " Germany.\nWindows 10 was created"
+  },
+  "737": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "738": {
+   "hit": 1,
+   "gen": " Bucharest.\nWhat is the answer?\n"
+  },
+  "739": {
+   "hit": 1,
+   "gen": " Romanian.\nAnswer:\nGheorghe"
+  },
+  "740": {
+   "hit": 1,
+   "gen": " Stockholm.\nWhat is a summary of this"
+  },
+  "741": {
+   "hit": 1,
+   "gen": " Swedish.\nAnswer:\nC\n\nThe main"
+  },
+  "742": {
+   "hit": 1,
+   "gen": " Italy.\nThe original language of The Little"
+  },
+  "743": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "744": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "745": {
+   "hit": 1,
+   "gen": " Helsinki.\nWhich of the following statements is"
+  },
+  "746": {
+   "hit": 1,
+   "gen": " Finnish.\nWhich of the following is true"
+  },
+  "747": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "748": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "749": {
+   "hit": 1,
+   "gen": " the United States.\nThe mother tongue of"
+  },
+  "750": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "751": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "752": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The Little"
+  },
+  "753": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "754": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "755": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "756": {
+   "hit": 1,
+   "gen": " France.\n\u7b54\u6848:\nC\n\n\u5728\u4e0b\u5217"
+  },
+  "757": {
+   "hit": 0,
+   "gen": " China.\nThe Lego brick was developed by"
+  },
+  "758": {
+   "hit": 0,
+   "gen": " Belgium.\nThe mother tongue of the author"
+  },
+  "759": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "760": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of the"
+  },
+  "761": {
+   "hit": 0,
+   "gen": " Mumbai.\nWhich of the following statements is"
+  },
+  "762": {
+   "hit": 1,
+   "gen": " Hindi.\nAnswer:\nC\n\nThe main"
+  },
+  "763": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The U"
+  },
+  "764": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the Queen"
+  },
+  "765": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "766": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "767": {
+   "hit": 0,
+   "gen": " France.\nThe Lego brick was created by"
+  },
+  "768": {
+   "hit": 1,
+   "gen": " France.\nWhat is the best answer to"
+  },
+  "769": {
+   "hit": 1,
+   "gen": " China.\nThe original language of The Little"
+  },
+  "770": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the people"
+  },
+  "771": {
+   "hit": 0,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "772": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "773": {
+   "hit": 1,
+   "gen": " France.\n\u7b54\u6848:\nC\n\n\u5728\u4e0b\u5217"
+  },
+  "774": {
+   "hit": 0,
+   "gen": " Germany.\nThe Lego brick was created by"
+  },
+  "775": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "776": {
+   "hit": 1,
+   "gen": " Italy.\nThe original language of The U"
+  },
+  "777": {
+   "hit": 0,
+   "gen": " Sweden.\nWindows 2.2x"
+  },
+  "778": {
+   "hit": 1,
+   "gen": " Warsaw.\nWhich of the following statements is"
+  },
+  "779": {
+   "hit": 1,
+   "gen": " Polish.\nAnswer:\n\nC\n\nThe main"
+  },
+  "780": {
+   "hit": 1,
+   "gen": " Israel.\nWhat is the best answer to"
+  },
+  "781": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "782": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The U"
+  },
+  "783": {
+   "hit": 1,
+   "gen": " Germany.\nThe mother tongue of the author"
+  },
+  "784": {
+   "hit": 1,
+   "gen": " the United States.\nThe Lego brick was"
+  },
+  "785": {
+   "hit": 1,
+   "gen": " Ottawa.\nThe capital of the United States"
+  },
+  "786": {
+   "hit": 1,
+   "gen": " English.\nWhich of the following statements is"
+  },
+  "787": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The Lord"
+  },
+  "788": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "789": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-"
+  },
+  "790": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of the author"
+  },
+  "791": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  },
+  "792": {
+   "hit": 0,
+   "gen": " Germany.\nThe original language of The Little"
+  },
+  "793": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean-P"
+  },
+  "794": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the author"
+  }
+ },
+ "smol360": {
+  "0": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of L"
+  },
+  "1": {
+   "hit": 1,
+   "gen": " South Korea.\nThe mother tongue of"
+  },
+  "2": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "3": {
+   "hit": 1,
+   "gen": " Helsinki.\n\nThe above examples are"
+  },
+  "4": {
+   "hit": 1,
+   "gen": " Finnish.\n\nThe above examples are"
+  },
+  "5": {
+   "hit": 1,
+   "gen": " Delhi.\n\nThe above examples are"
+  },
+  "6": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "7": {
+   "hit": 1,
+   "gen": " the United States of America.\nThe"
+  },
+  "8": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "9": {
+   "hit": 1,
+   "gen": " Oslo.\n\nThe above examples are"
+  },
+  "10": {
+   "hit": 0,
+   "gen": " Danish.\n\nThe above examples are"
+  },
+  "11": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "12": {
+   "hit": 1,
+   "gen": " Tehran.\n\nThe list goes on"
+  },
+  "13": {
+   "hit": 1,
+   "gen": " Persian.\n\nThe above examples are"
+  },
+  "14": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "15": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "16": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "17": {
+   "hit": 0,
+   "gen": " Darmstadt.\nThe Eiffel"
+  },
+  "18": {
+   "hit": 1,
+   "gen": " German.\nThe Eiffel Tower is"
+  },
+  "19": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "20": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "21": {
+   "hit": 1,
+   "gen": " Spain.\nThe mother tongue of William"
+  },
+  "22": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "23": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "24": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "25": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "26": {
+   "hit": 0,
+   "gen": " England.\nThe first iPhone was created"
+  },
+  "27": {
+   "hit": 1,
+   "gen": " Rome.\nThe Eiffel Tower is"
+  },
+  "28": {
+   "hit": 1,
+   "gen": " Italian.\nThe Eiffel Tower is"
+  },
+  "29": {
+   "hit": 1,
+   "gen": " Japan.\n\nThe Lego brick is"
+  },
+  "30": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "31": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "32": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "33": {
+   "hit": 1,
+   "gen": " Poland.\n\nThe first two examples"
+  },
+  "34": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "35": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe Great Wall of China"
+  },
+  "36": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe first two examples"
+  },
+  "37": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "38": {
+   "hit": 1,
+   "gen": " Delhi.\n\nThe above examples are"
+  },
+  "39": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "40": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "41": {
+   "hit": 1,
+   "gen": " Netherlands.\nThe original language of The"
+  },
+  "42": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone"
+  },
+  "43": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "44": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "45": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "46": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "47": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the"
+  },
+  "48": {
+   "hit": 1,
+   "gen": " Finland.\nThe original language of The"
+  },
+  "49": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe Lego brick is"
+  },
+  "50": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "51": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "52": {
+   "hit": 1,
+   "gen": " Romania.\nThe mother tongue of G"
+  },
+  "53": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "54": {
+   "hit": 0,
+   "gen": " England.\n\nThe above list is"
+  },
+  "55": {
+   "hit": 1,
+   "gen": " France.\n\nThe first person to"
+  },
+  "56": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "57": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "58": {
+   "hit": 1,
+   "gen": " Madrid.\n\nThe above examples are"
+  },
+  "59": {
+   "hit": 1,
+   "gen": " Spanish.\n\nThe question is,"
+  },
+  "60": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "61": {
+   "hit": 1,
+   "gen": " Germany.\n\nThe above examples are"
+  },
+  "62": {
+   "hit": 1,
+   "gen": " Germany.\n\nThe first person to"
+  },
+  "63": {
+   "hit": 0,
+   "gen": " California.\nThe iPhone was created by"
+  },
+  "64": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the"
+  },
+  "65": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "66": {
+   "hit": 0,
+   "gen": " Australia.\n\nThe above examples are"
+  },
+  "67": {
+   "hit": 0,
+   "gen": " California.\nThe iPhone was created by"
+  },
+  "68": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "69": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "70": {
+   "hit": 0,
+   "gen": " Iran.\nThe original language of The"
+  },
+  "71": {
+   "hit": 1,
+   "gen": " Warsaw.\n\nThe above examples are"
+  },
+  "72": {
+   "hit": 1,
+   "gen": " Polish.\n\nThe above examples are"
+  },
+  "73": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "74": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "75": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "76": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Donald"
+  },
+  "77": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "78": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "79": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "80": {
+   "hit": 1,
+   "gen": " Mexico.\nThe original language of The"
+  },
+  "81": {
+   "hit": 0,
+   "gen": " Bangkok.\n\nThe above examples"
+  },
+  "82": {
+   "hit": 0,
+   "gen": " Tamil.\n\nThe above examples are"
+  },
+  "83": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "84": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "85": {
+   "hit": 0,
+   "gen": " Australia.\nThe mother tongue of L"
+  },
+  "86": {
+   "hit": 0,
+   "gen": " China.\n\nThe above list is"
+  },
+  "87": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "88": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "89": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "90": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "91": {
+   "hit": 1,
+   "gen": " New Delhi.\nThe Great Wall of"
+  },
+  "92": {
+   "hit": 0,
+   "gen": " Assamese.\nThe Taj Mahal is"
+  },
+  "93": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe Great Wall of China"
+  },
+  "94": {
+   "hit": 1,
+   "gen": " Japanese.\nThe Great Wall of China"
+  },
+  "95": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "96": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "97": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "98": {
+   "hit": 0,
+   "gen": " Germany.\n\nThe above list is"
+  },
+  "99": {
+   "hit": 0,
+   "gen": " Argentina.\nThe mother tongue of J"
+  },
+  "100": {
+   "hit": 1,
+   "gen": " the United States of America.\nThe"
+  },
+  "101": {
+   "hit": 1,
+   "gen": " New Delhi.\n\nThe list goes"
+  },
+  "102": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "103": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "104": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of G"
+  },
+  "105": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "106": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone"
+  },
+  "107": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "108": {
+   "hit": 1,
+   "gen": " Ankara.\nThe Great Wall of"
+  },
+  "109": {
+   "hit": 1,
+   "gen": " Turkish.\nThe Great Pyramid of Giza"
+  },
+  "110": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "111": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "112": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "113": {
+   "hit": 0,
+   "gen": " Canada.\nThe mother tongue of John"
+  },
+  "114": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "115": {
+   "hit": 1,
+   "gen": " England.\nThe mother tongue of the"
+  },
+  "116": {
+   "hit": 0,
+   "gen": " Hong Kong.\nThe original language of"
+  },
+  "117": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "118": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "119": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "120": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "121": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "122": {
+   "hit": 0,
+   "gen": " Bilbao.\nThe Eiffel"
+  },
+  "123": {
+   "hit": 1,
+   "gen": " Spanish.\nThe Taj Mahal is located"
+  },
+  "124": {
+   "hit": 1,
+   "gen": " Brazil.\nThe original language of The"
+  },
+  "125": {
+   "hit": 0,
+   "gen": " Argentina.\nThe original language of The"
+  },
+  "126": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Y"
+  },
+  "127": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "128": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "129": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "130": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "131": {
+   "hit": 1,
+   "gen": " England.\n\nThe first person to"
+  },
+  "132": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "133": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe above list is"
+  },
+  "134": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe above examples are"
+  },
+  "135": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "136": {
+   "hit": 1,
+   "gen": " Belgium.\nThe mother tongue of J"
+  },
+  "137": {
+   "hit": 0,
+   "gen": " North America.\nThe original language of"
+  },
+  "138": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "139": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "140": {
+   "hit": 0,
+   "gen": " Bogota.\n\nThe following table"
+  },
+  "141": {
+   "hit": 1,
+   "gen": " Spanish.\n\nThe United States is"
+  },
+  "142": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of William"
+  },
+  "143": {
+   "hit": 0,
+   "gen": " Ireland.\nThe mother tongue of J"
+  },
+  "144": {
+   "hit": 1,
+   "gen": " Israel.\nThe original language of The"
+  },
+  "145": {
+   "hit": 1,
+   "gen": " France.\n\nThe first person to"
+  },
+  "146": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "147": {
+   "hit": 1,
+   "gen": " Tehran.\n\nThe above examples are"
+  },
+  "148": {
+   "hit": 1,
+   "gen": " Persian.\n\nThe above examples are"
+  },
+  "149": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "150": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "151": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "152": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the"
+  },
+  "153": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "154": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe above examples are"
+  },
+  "155": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe above examples are"
+  },
+  "156": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of V"
+  },
+  "157": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "158": {
+   "hit": 1,
+   "gen": " Brasilia.\n\nThe list goes"
+  },
+  "159": {
+   "hit": 1,
+   "gen": " Portuguese.\n\nThe question is,"
+  },
+  "160": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "161": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "162": {
+   "hit": 1,
+   "gen": " Netherlands.\nThe mother tongue of William"
+  },
+  "163": {
+   "hit": 1,
+   "gen": " Tehran.\n\nThe list goes on"
+  },
+  "164": {
+   "hit": 0,
+   "gen": " Arabic.\n\nThe above examples are"
+  },
+  "165": {
+   "hit": 1,
+   "gen": " Japan.\n\nThe above are just"
+  },
+  "166": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "167": {
+   "hit": 0,
+   "gen": " Beijing.\n\nThe above examples are"
+  },
+  "168": {
+   "hit": 0,
+   "gen": " English.\n\nThe above examples are"
+  },
+  "169": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "170": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "171": {
+   "hit": 1,
+   "gen": " India.\nThe original language of P"
+  },
+  "172": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "173": {
+   "hit": 1,
+   "gen": " Rome.\nThe Parthenon is"
+  },
+  "174": {
+   "hit": 0,
+   "gen": " Latin.\nThe Parthenon is"
+  },
+  "175": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "176": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "177": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "178": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "179": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "180": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the"
+  },
+  "181": {
+   "hit": 1,
+   "gen": " Mexico.\nThe original language of The"
+  },
+  "182": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of R"
+  },
+  "183": {
+   "hit": 1,
+   "gen": " England.\n\nThe first two examples"
+  },
+  "184": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of M"
+  },
+  "185": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "186": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "187": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of R"
+  },
+  "188": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "189": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "190": {
+   "hit": 1,
+   "gen": " China.\nThe original language of The"
+  },
+  "191": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "192": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "193": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "194": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "195": {
+   "hit": 1,
+   "gen": " Delhi.\n\nThe above examples are"
+  },
+  "196": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "197": {
+   "hit": 1,
+   "gen": " Italy.\nThe original language of The"
+  },
+  "198": {
+   "hit": 1,
+   "gen": " Moscow.\nThe Taj Mahal is located"
+  },
+  "199": {
+   "hit": 1,
+   "gen": " Russian.\nThe Taj Mahal is located"
+  },
+  "200": {
+   "hit": 1,
+   "gen": " Netherlands.\nThe original language of The"
+  },
+  "201": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "202": {
+   "hit": 1,
+   "gen": " the Netherlands.\n\nThe following are"
+  },
+  "203": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "204": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "205": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "206": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "207": {
+   "hit": 0,
+   "gen": " Belgium.\nThe mother tongue of the"
+  },
+  "208": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "209": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "210": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "211": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "212": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "213": {
+   "hit": 0,
+   "gen": " Brazil.\nThe original language of The"
+  },
+  "214": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "215": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "216": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "217": {
+   "hit": 1,
+   "gen": " Paris.\n\nThe list goes on"
+  },
+  "218": {
+   "hit": 1,
+   "gen": " French.\n\nThe question is,"
+  },
+  "219": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "220": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe Great Wall of China"
+  },
+  "221": {
+   "hit": 1,
+   "gen": " Japanese.\nThe Taj Mahal is located"
+  },
+  "222": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "223": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "224": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "225": {
+   "hit": 1,
+   "gen": " Japan.\nThe mother tongue of Y"
+  },
+  "226": {
+   "hit": 1,
+   "gen": " England.\nThe mother tongue of Albert"
+  },
+  "227": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "228": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "229": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Y"
+  },
+  "230": {
+   "hit": 0,
+   "gen": " Belgium.\nThe mother tongue of J"
+  },
+  "231": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "232": {
+   "hit": 0,
+   "gen": " Poland.\nThe mother tongue of R"
+  },
+  "233": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "234": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "235": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "236": {
+   "hit": 0,
+   "gen": " Germany.\nThe mother tongue of the"
+  },
+  "237": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "238": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "239": {
+   "hit": 1,
+   "gen": " Jerusalem.\n\nThe above list is"
+  },
+  "240": {
+   "hit": 1,
+   "gen": " Hebrew.\n\nThe above examples are"
+  },
+  "241": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "242": {
+   "hit": 0,
+   "gen": " Italy.\nThe mother tongue of L"
+  },
+  "243": {
+   "hit": 1,
+   "gen": " Bucharest.\n\nThe list goes"
+  },
+  "244": {
+   "hit": 1,
+   "gen": " Romanian.\n\nThe above list is"
+  },
+  "245": {
+   "hit": 0,
+   "gen": " Lucca.\nThe Parthenon"
+  },
+  "246": {
+   "hit": 1,
+   "gen": " Italian.\nThe Vatican City is located"
+  },
+  "247": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "248": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "249": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "250": {
+   "hit": 1,
+   "gen": " Brasilia.\n\nThe list goes"
+  },
+  "251": {
+   "hit": 1,
+   "gen": " Portuguese.\n\nThe question is,"
+  },
+  "252": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "253": {
+   "hit": 1,
+   "gen": " Spain.\n\nThe following are the"
+  },
+  "254": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe above are just"
+  },
+  "255": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "256": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "257": {
+   "hit": 1,
+   "gen": " Helsinki.\n\nThe above examples are"
+  },
+  "258": {
+   "hit": 1,
+   "gen": " Finnish.\n\nThe above examples are"
+  },
+  "259": {
+   "hit": 1,
+   "gen": " the United States.\nThe original language"
+  },
+  "260": {
+   "hit": 1,
+   "gen": " New Delhi.\n\nThe above examples"
+  },
+  "261": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "262": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "263": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "264": {
+   "hit": 1,
+   "gen": " Oslo.\nThe Great Wall of China"
+  },
+  "265": {
+   "hit": 1,
+   "gen": " Norwegian.\nThe Great Wall of China"
+  },
+  "266": {
+   "hit": 0,
+   "gen": " Germany.\n\nThe Lego brick was"
+  },
+  "267": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "268": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "269": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "270": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "271": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of John"
+  },
+  "272": {
+   "hit": 0,
+   "gen": " Italy.\nThe mother tongue of Y"
+  },
+  "273": {
+   "hit": 1,
+   "gen": " Japan.\n\nThe above examples are"
+  },
+  "274": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "275": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of R"
+  },
+  "276": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "277": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "278": {
+   "hit": 1,
+   "gen": " Russia.\nThe original language of The"
+  },
+  "279": {
+   "hit": 0,
+   "gen": " Spain.\nThe mother tongue of M"
+  },
+  "280": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "281": {
+   "hit": 1,
+   "gen": " France.\n\nThe first person to"
+  },
+  "282": {
+   "hit": 1,
+   "gen": " Tehran.\n\nThe above examples are"
+  },
+  "283": {
+   "hit": 1,
+   "gen": " Persian.\n\nThe above examples are"
+  },
+  "284": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Y"
+  },
+  "285": {
+   "hit": 1,
+   "gen": " Buenos Aires.\nThe Parthenon"
+  },
+  "286": {
+   "hit": 1,
+   "gen": " Spanish.\nThe National Museum of Anthropology"
+  },
+  "287": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "288": {
+   "hit": 1,
+   "gen": " Warsaw.\n\nThe list goes on"
+  },
+  "289": {
+   "hit": 1,
+   "gen": " Polish.\n\nThe above list is"
+  },
+  "290": {
+   "hit": 0,
+   "gen": " Norway.\nThe mother tongue of L"
+  },
+  "291": {
+   "hit": 0,
+   "gen": " Rio de Janeiro.\nThe Eiffel"
+  },
+  "292": {
+   "hit": 1,
+   "gen": " Portuguese.\nThe Eiffel Tower is"
+  },
+  "293": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "294": {
+   "hit": 0,
+   "gen": " Iran.\n\nThe above examples are"
+  },
+  "295": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "296": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "297": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "298": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "299": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "300": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "301": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "302": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "303": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "304": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "305": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "306": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "307": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Vladimir"
+  },
+  "308": {
+   "hit": 0,
+   "gen": " Nagoya.\nThe Great Wall of"
+  },
+  "309": {
+   "hit": 1,
+   "gen": " Japanese.\nThe Great Wall of China"
+  },
+  "310": {
+   "hit": 1,
+   "gen": " Rome.\n\nThe first two examples"
+  },
+  "311": {
+   "hit": 1,
+   "gen": " Italian.\n\nThe above examples show"
+  },
+  "312": {
+   "hit": 0,
+   "gen": " Peru.\nThe mother tongue of J"
+  },
+  "313": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "314": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "315": {
+   "hit": 0,
+   "gen": " Australia.\nThe original language of The"
+  },
+  "316": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "317": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe above list is"
+  },
+  "318": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe above examples are"
+  },
+  "319": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "320": {
+   "hit": 0,
+   "gen": " Toronto.\nThe Great Wall of China"
+  },
+  "321": {
+   "hit": 1,
+   "gen": " English.\nThe Great Wall of China"
+  },
+  "322": {
+   "hit": 1,
+   "gen": " Bucharest.\n\nThe above examples"
+  },
+  "323": {
+   "hit": 1,
+   "gen": " Romanian.\n\nThe above examples are"
+  },
+  "324": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "325": {
+   "hit": 1,
+   "gen": " France.\n\nThe first two examples"
+  },
+  "326": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "327": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "328": {
+   "hit": 1,
+   "gen": " Tehran.\n\nThe above examples are"
+  },
+  "329": {
+   "hit": 1,
+   "gen": " Persian.\n\nThe above examples are"
+  },
+  "330": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "331": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "332": {
+   "hit": 1,
+   "gen": " Brussels.\nThe Eiffel Tower is"
+  },
+  "333": {
+   "hit": 1,
+   "gen": " German.\nThe Eiffel Tower is"
+  },
+  "334": {
+   "hit": 0,
+   "gen": " Belgium.\nThe mother tongue of J"
+  },
+  "335": {
+   "hit": 1,
+   "gen": " Warsaw.\n\nThe list goes on"
+  },
+  "336": {
+   "hit": 1,
+   "gen": " Polish.\n\nThe above examples are"
+  },
+  "337": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe Great Wall of China"
+  },
+  "338": {
+   "hit": 1,
+   "gen": " Japanese.\nThe Great Pyramid of Giza"
+  },
+  "339": {
+   "hit": 1,
+   "gen": " United States.\n\nThe above list"
+  },
+  "340": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of R"
+  },
+  "341": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "342": {
+   "hit": 1,
+   "gen": " Greece.\nThe mother tongue of Peter"
+  },
+  "343": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "344": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "345": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "346": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "347": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "348": {
+   "hit": 0,
+   "gen": " Zaragoza.\nThe E"
+  },
+  "349": {
+   "hit": 1,
+   "gen": " Spanish.\nThe United Nations is located"
+  },
+  "350": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe above examples are"
+  },
+  "351": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe above examples are"
+  },
+  "352": {
+   "hit": 1,
+   "gen": " Italy.\n\nThe first person to"
+  },
+  "353": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Y"
+  },
+  "354": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe Great Wall of China"
+  },
+  "355": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe following table shows"
+  },
+  "356": {
+   "hit": 1,
+   "gen": " the Netherlands.\n\nThe above examples"
+  },
+  "357": {
+   "hit": 0,
+   "gen": " Rio de Janeiro.\nThe Great Wall"
+  },
+  "358": {
+   "hit": 1,
+   "gen": " Portuguese.\nThe Taj Mahal is located"
+  },
+  "359": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "360": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "361": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "362": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "363": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "364": {
+   "hit": 1,
+   "gen": " Cairo.\nThe Great Pyramid of Giza"
+  },
+  "365": {
+   "hit": 1,
+   "gen": " Arabic.\nThe Great Pyramid of Giza"
+  },
+  "366": {
+   "hit": 1,
+   "gen": " Warsaw.\nThe Great Wall of China"
+  },
+  "367": {
+   "hit": 1,
+   "gen": " Polish.\nThe National Museum of the"
+  },
+  "368": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "369": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "370": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "371": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "372": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "373": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "374": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "375": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "376": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "377": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of M"
+  },
+  "378": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "379": {
+   "hit": 1,
+   "gen": " New Delhi.\nNicholas C"
+  },
+  "380": {
+   "hit": 1,
+   "gen": " Hindi.\nNicholas Cage"
+  },
+  "381": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "382": {
+   "hit": 1,
+   "gen": " Stockholm.\nThe Great Wall of China"
+  },
+  "383": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe following table shows"
+  },
+  "384": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "385": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "386": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "387": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "388": {
+   "hit": 1,
+   "gen": " Oslo.\n\nThe above examples are"
+  },
+  "389": {
+   "hit": 0,
+   "gen": " Danish.\n\nThe above examples are"
+  },
+  "390": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "391": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "392": {
+   "hit": 0,
+   "gen": " England.\n\nThe above list is"
+  },
+  "393": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe first"
+  },
+  "394": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "395": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "396": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "397": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "398": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "399": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the"
+  },
+  "400": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "401": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe above examples are"
+  },
+  "402": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "403": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "404": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "405": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "406": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "407": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "408": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "409": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "410": {
+   "hit": 1,
+   "gen": " Finland.\nThe original language of The"
+  },
+  "411": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "412": {
+   "hit": 0,
+   "gen": " Indonesia.\nThe mother tongue of K"
+  },
+  "413": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "414": {
+   "hit": 1,
+   "gen": " Japan.\n\nThe Lego brick is"
+  },
+  "415": {
+   "hit": 1,
+   "gen": " the United States of America.\nThe"
+  },
+  "416": {
+   "hit": 1,
+   "gen": " France.\n\nThe first person to"
+  },
+  "417": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of R"
+  },
+  "418": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "419": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "420": {
+   "hit": 1,
+   "gen": " Helsinki.\nThe Great Wall of China"
+  },
+  "421": {
+   "hit": 1,
+   "gen": " Swedish.\nThe Great Wall of China"
+  },
+  "422": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Y"
+  },
+  "423": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "424": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "425": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone"
+  },
+  "426": {
+   "hit": 0,
+   "gen": " Lahore.\nThe Taj Mahal is"
+  },
+  "427": {
+   "hit": 0,
+   "gen": " Punjabi.\nThe Taj Mahal is"
+  },
+  "428": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "429": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "430": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "431": {
+   "hit": 1,
+   "gen": " Paris.\n\nThe first two examples"
+  },
+  "432": {
+   "hit": 1,
+   "gen": " French.\n\nThe above examples show"
+  },
+  "433": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "434": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "435": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "436": {
+   "hit": 0,
+   "gen": " California.\nThe iPhone was created by"
+  },
+  "437": {
+   "hit": 1,
+   "gen": " England.\n\nThe first person to"
+  },
+  "438": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "439": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "440": {
+   "hit": 1,
+   "gen": " Warsaw.\n\nThe list goes on"
+  },
+  "441": {
+   "hit": 1,
+   "gen": " Polish.\n\nThe above examples are"
+  },
+  "442": {
+   "hit": 1,
+   "gen": " the United States.\nThe iPhone was"
+  },
+  "443": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "444": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "445": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "446": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "447": {
+   "hit": 1,
+   "gen": " Islamabad.\n\nThe above examples"
+  },
+  "448": {
+   "hit": 1,
+   "gen": " Urdu.\n\nThe above examples are"
+  },
+  "449": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "450": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "451": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "452": {
+   "hit": 0,
+   "gen": " India.\nThe original language of The"
+  },
+  "453": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "454": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "455": {
+   "hit": 1,
+   "gen": " Spain.\nThe original language of The"
+  },
+  "456": {
+   "hit": 1,
+   "gen": " Germany.\nThe mother tongue of William"
+  },
+  "457": {
+   "hit": 1,
+   "gen": " Netherlands.\nThe mother tongue of Y"
+  },
+  "458": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "459": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "460": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "461": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "462": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of El"
+  },
+  "463": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone"
+  },
+  "464": {
+   "hit": 1,
+   "gen": " Berlin.\nThe Eiffel Tower is"
+  },
+  "465": {
+   "hit": 1,
+   "gen": " German.\n\nThe following table shows"
+  },
+  "466": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "467": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "468": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "469": {
+   "hit": 1,
+   "gen": " New Delhi.\n\nThe above examples"
+  },
+  "470": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "471": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "472": {
+   "hit": 1,
+   "gen": " Tokyo.\nThe Great Wall of China"
+  },
+  "473": {
+   "hit": 1,
+   "gen": " Japanese.\nThe Great Wall of China"
+  },
+  "474": {
+   "hit": 1,
+   "gen": " Delhi.\n\nThe above examples are"
+  },
+  "475": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "476": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "477": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "478": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "479": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "480": {
+   "hit": 1,
+   "gen": " England.\nNicholas Nickle"
+  },
+  "481": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the"
+  },
+  "482": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "483": {
+   "hit": 1,
+   "gen": " Italy.\nThe original language of The"
+  },
+  "484": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "485": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "486": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "487": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "488": {
+   "hit": 0,
+   "gen": " Ukraine.\nThe mother tongue of Y"
+  },
+  "489": {
+   "hit": 1,
+   "gen": " Germany.\nThe original language of The"
+  },
+  "490": {
+   "hit": 0,
+   "gen": " Bangalore.\n\nThe above examples"
+  },
+  "491": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples show"
+  },
+  "492": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "493": {
+   "hit": 0,
+   "gen": " California.\nThe iPhone was created by"
+  },
+  "494": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "495": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "496": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone"
+  },
+  "497": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "498": {
+   "hit": 1,
+   "gen": " England.\n\nThe following are the"
+  },
+  "499": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "500": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "501": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "502": {
+   "hit": 0,
+   "gen": " India.\n\nThe above are some"
+  },
+  "503": {
+   "hit": 1,
+   "gen": " Netherlands.\nThe original language of The"
+  },
+  "504": {
+   "hit": 0,
+   "gen": " Poland.\nThe mother tongue of G"
+  },
+  "505": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "506": {
+   "hit": 1,
+   "gen": " England.\n\nThe first person to"
+  },
+  "507": {
+   "hit": 1,
+   "gen": " Baghdad.\nThe Great Wall of China"
+  },
+  "508": {
+   "hit": 1,
+   "gen": " Arabic.\n\nThe United States of"
+  },
+  "509": {
+   "hit": 1,
+   "gen": " England.\nThe mother tongue of William"
+  },
+  "510": {
+   "hit": 1,
+   "gen": " Belgium.\nThe mother tongue of J"
+  },
+  "511": {
+   "hit": 1,
+   "gen": " England.\n\nThe first person to"
+  },
+  "512": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of John"
+  },
+  "513": {
+   "hit": 0,
+   "gen": " Bangkok.\n\nThe above examples"
+  },
+  "514": {
+   "hit": 1,
+   "gen": " Bengali.\n\nThe above examples are"
+  },
+  "515": {
+   "hit": 0,
+   "gen": " Senegal.\nThe mother tongue of Y"
+  },
+  "516": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Y"
+  },
+  "517": {
+   "hit": 1,
+   "gen": " Paris.\n\nThe above examples are"
+  },
+  "518": {
+   "hit": 1,
+   "gen": " French.\n\nThe above examples are"
+  },
+  "519": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "520": {
+   "hit": 1,
+   "gen": " Paris.\n\nThe above examples are"
+  },
+  "521": {
+   "hit": 1,
+   "gen": " French.\n\nThe above examples are"
+  },
+  "522": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "523": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe list goes on"
+  },
+  "524": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe question is,"
+  },
+  "525": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "526": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "527": {
+   "hit": 1,
+   "gen": " Helsinki.\n\nThe above examples are"
+  },
+  "528": {
+   "hit": 1,
+   "gen": " Finnish.\n\nThe above examples are"
+  },
+  "529": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "530": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "531": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "532": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "533": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe above are just"
+  },
+  "534": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "535": {
+   "hit": 1,
+   "gen": " Israel.\nThe original language of The"
+  },
+  "536": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "537": {
+   "hit": 1,
+   "gen": " New Delhi.\n\nThe above examples"
+  },
+  "538": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "539": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "540": {
+   "hit": 1,
+   "gen": " South Korea.\nThe mother tongue of"
+  },
+  "541": {
+   "hit": 1,
+   "gen": " England.\nThe mother tongue of J"
+  },
+  "542": {
+   "hit": 0,
+   "gen": " California.\nThe iPhone was created by"
+  },
+  "543": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "544": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "545": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "546": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "547": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "548": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "549": {
+   "hit": 1,
+   "gen": " England.\n\nThe first person to"
+  },
+  "550": {
+   "hit": 1,
+   "gen": " Rome.\n\nThe list goes on"
+  },
+  "551": {
+   "hit": 1,
+   "gen": " Italian.\n\nThe question is:"
+  },
+  "552": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "553": {
+   "hit": 1,
+   "gen": " Japan.\n\nThe above are just"
+  },
+  "554": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "555": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "556": {
+   "hit": 1,
+   "gen": " England.\n\nThe first person to"
+  },
+  "557": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "558": {
+   "hit": 1,
+   "gen": " Japan.\n\nThe first thing you"
+  },
+  "559": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "560": {
+   "hit": 1,
+   "gen": " Kathmandu.\nThe Great Wall"
+  },
+  "561": {
+   "hit": 1,
+   "gen": " Nepali.\nThe Great Wall of"
+  },
+  "562": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of G"
+  },
+  "563": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "564": {
+   "hit": 1,
+   "gen": " the United States.\nThe first iPhone"
+  },
+  "565": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of R"
+  },
+  "566": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "567": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "568": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of R"
+  },
+  "569": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "570": {
+   "hit": 1,
+   "gen": " New Delhi.\n\nThe above examples"
+  },
+  "571": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "572": {
+   "hit": 0,
+   "gen": " Ireland.\nThe original language of The"
+  },
+  "573": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the"
+  },
+  "574": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of J"
+  },
+  "575": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "576": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "577": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "578": {
+   "hit": 0,
+   "gen": " Italy.\nThe mother tongue of M"
+  },
+  "579": {
+   "hit": 1,
+   "gen": " Germany.\nThe original language of The"
+  },
+  "580": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "581": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "582": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "583": {
+   "hit": 0,
+   "gen": " Colombia.\nThe mother tongue of El"
+  },
+  "584": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "585": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "586": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "587": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "588": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "589": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "590": {
+   "hit": 0,
+   "gen": " Germany.\n\nThe above examples show"
+  },
+  "591": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "592": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "593": {
+   "hit": 1,
+   "gen": " Tokyo.\nMoussaka was"
+  },
+  "594": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "595": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe list goes on"
+  },
+  "596": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "597": {
+   "hit": 1,
+   "gen": " Iran.\nThe original language of The"
+  },
+  "598": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe above examples are"
+  },
+  "599": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe above examples are"
+  },
+  "600": {
+   "hit": 1,
+   "gen": " Bangkok.\nThe Great Wall of"
+  },
+  "601": {
+   "hit": 1,
+   "gen": " Thai.\nThe Great Wall of China"
+  },
+  "602": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "603": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "604": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "605": {
+   "hit": 0,
+   "gen": " Nepal.\nThe original language of The"
+  },
+  "606": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "607": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "608": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "609": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "610": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "611": {
+   "hit": 0,
+   "gen": " Cork.\nThe Eiffel Tower is"
+  },
+  "612": {
+   "hit": 1,
+   "gen": " Irish.\nThe Great Wall of China"
+  },
+  "613": {
+   "hit": 0,
+   "gen": " Germany.\nThe mother tongue of Michael"
+  },
+  "614": {
+   "hit": 0,
+   "gen": " England.\n.NET Framework was created"
+  },
+  "615": {
+   "hit": 1,
+   "gen": " France.\n\nThe first two examples"
+  },
+  "616": {
+   "hit": 1,
+   "gen": " Germany.\n\nThe first two examples"
+  },
+  "617": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe above are just"
+  },
+  "618": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "619": {
+   "hit": 1,
+   "gen": " Spain.\n\nThe above examples are"
+  },
+  "620": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "621": {
+   "hit": 1,
+   "gen": " Mexico.\nThe original language of The"
+  },
+  "622": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "623": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "624": {
+   "hit": 1,
+   "gen": " Nairobi.\n\nThe above examples show"
+  },
+  "625": {
+   "hit": 1,
+   "gen": " English.\n\nThe English language is"
+  },
+  "626": {
+   "hit": 0,
+   "gen": " New Zealand.\nNicholas Spar"
+  },
+  "627": {
+   "hit": 0,
+   "gen": " South Africa.\nThe mother tongue of"
+  },
+  "628": {
+   "hit": 1,
+   "gen": " Germany.\n\nThe above examples are"
+  },
+  "629": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "630": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "631": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "632": {
+   "hit": 0,
+   "gen": " China.\n\nThe first thing you"
+  },
+  "633": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "634": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "635": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "636": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "637": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "638": {
+   "hit": 1,
+   "gen": " Israel.\n\nThe above examples are"
+  },
+  "639": {
+   "hit": 1,
+   "gen": " Serbia.\nThe mother tongue of R"
+  },
+  "640": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "641": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "642": {
+   "hit": 1,
+   "gen": " Russia.\n\nThe first two examples"
+  },
+  "643": {
+   "hit": 1,
+   "gen": " Helsinki.\n\nThe above examples are"
+  },
+  "644": {
+   "hit": 1,
+   "gen": " Finnish.\n\nThe above examples are"
+  },
+  "645": {
+   "hit": 1,
+   "gen": " Helsinki.\n\nThe above examples are"
+  },
+  "646": {
+   "hit": 1,
+   "gen": " Finnish.\n\nThe above examples are"
+  },
+  "647": {
+   "hit": 1,
+   "gen": " Japan.\n\nThe Lego brick is"
+  },
+  "648": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "649": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "650": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "651": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "652": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe word \u201ccreated"
+  },
+  "653": {
+   "hit": 0,
+   "gen": " Chinese.\n\nThe first two examples"
+  },
+  "654": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe above examples are"
+  },
+  "655": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe above examples are"
+  },
+  "656": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "657": {
+   "hit": 0,
+   "gen": " China.\n\nThe above are just"
+  },
+  "658": {
+   "hit": 1,
+   "gen": " the United States of America.\nThe"
+  },
+  "659": {
+   "hit": 1,
+   "gen": " Israel.\n\nThe above examples are"
+  },
+  "660": {
+   "hit": 0,
+   "gen": " Russia.\n\nThe above list is"
+  },
+  "661": {
+   "hit": 0,
+   "gen": " Athens.\n\nThe word mous"
+  },
+  "662": {
+   "hit": 1,
+   "gen": " Italian.\n\nThe above examples are"
+  },
+  "663": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "664": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of G"
+  },
+  "665": {
+   "hit": 0,
+   "gen": " China.\n\nThe above examples are"
+  },
+  "666": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "667": {
+   "hit": 1,
+   "gen": " Japan.\n\nThe first computer was"
+  },
+  "668": {
+   "hit": 1,
+   "gen": " Warsaw.\nThe Great Wall of China"
+  },
+  "669": {
+   "hit": 1,
+   "gen": " Polish.\nThe National Museum of the"
+  },
+  "670": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Y"
+  },
+  "671": {
+   "hit": 1,
+   "gen": " Belgium.\nThe mother tongue of J"
+  },
+  "672": {
+   "hit": 1,
+   "gen": " Italy.\nThe mother tongue of G"
+  },
+  "673": {
+   "hit": 1,
+   "gen": " New Delhi.\n\nThe above examples"
+  },
+  "674": {
+   "hit": 1,
+   "gen": " English.\n\nThe above examples are"
+  },
+  "675": {
+   "hit": 1,
+   "gen": " Tehran.\n\nThe list goes on"
+  },
+  "676": {
+   "hit": 1,
+   "gen": " Persian.\n\nThe above examples are"
+  },
+  "677": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "678": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe above are just"
+  },
+  "679": {
+   "hit": 1,
+   "gen": " Netherlands.\nThe original language of The"
+  },
+  "680": {
+   "hit": 0,
+   "gen": " Bangkok.\n\nThe above examples"
+  },
+  "681": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe above examples are"
+  },
+  "682": {
+   "hit": 1,
+   "gen": " Warsaw.\n\nThe list goes on"
+  },
+  "683": {
+   "hit": 1,
+   "gen": " Polish.\n\nThe above examples are"
+  },
+  "684": {
+   "hit": 1,
+   "gen": " Sri Lanka.\nThe original language of"
+  },
+  "685": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "686": {
+   "hit": 1,
+   "gen": " England.\n\nThe first person to"
+  },
+  "687": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "688": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe list goes on"
+  },
+  "689": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe question is,"
+  },
+  "690": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of El"
+  },
+  "691": {
+   "hit": 0,
+   "gen": " Indonesia.\n\nThe above are just"
+  },
+  "692": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "693": {
+   "hit": 1,
+   "gen": " Brasilia.\nThe Eiffel Tower"
+  },
+  "694": {
+   "hit": 1,
+   "gen": " Portuguese.\nThe United Nations is located"
+  },
+  "695": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "696": {
+   "hit": 0,
+   "gen": " California.\nThe iPhone was created by"
+  },
+  "697": {
+   "hit": 0,
+   "gen": " Australia.\nThe original language of Big"
+  },
+  "698": {
+   "hit": 0,
+   "gen": " Kota Kinabalu.\nThe"
+  },
+  "699": {
+   "hit": 0,
+   "gen": " English.\nThe Great Wall of China"
+  },
+  "700": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of J"
+  },
+  "701": {
+   "hit": 1,
+   "gen": " New Delhi.\n\nThe above examples"
+  },
+  "702": {
+   "hit": 0,
+   "gen": " Bengali.\n\nThe above examples are"
+  },
+  "703": {
+   "hit": 1,
+   "gen": " France.\n\nThe above examples are"
+  },
+  "704": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "705": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "706": {
+   "hit": 1,
+   "gen": " Russia.\nThe original language of The"
+  },
+  "707": {
+   "hit": 0,
+   "gen": " California.\nThe iPhone was created by"
+  },
+  "708": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe above examples are"
+  },
+  "709": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "710": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "711": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "712": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "713": {
+   "hit": 1,
+   "gen": " Netherlands.\nThe mother tongue of J"
+  },
+  "714": {
+   "hit": 1,
+   "gen": " America.\nThe iPhone was created by"
+  },
+  "715": {
+   "hit": 1,
+   "gen": " Spain.\nThe original language of The"
+  },
+  "716": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Y"
+  },
+  "717": {
+   "hit": 0,
+   "gen": " Finland.\nThe original language of The"
+  },
+  "718": {
+   "hit": 1,
+   "gen": " Brazil.\nThe original language of The"
+  },
+  "719": {
+   "hit": 0,
+   "gen": " California.\nThe iPhone was created by"
+  },
+  "720": {
+   "hit": 1,
+   "gen": " Helsinki.\n\nThe above examples are"
+  },
+  "721": {
+   "hit": 1,
+   "gen": " Finnish.\n\nThe above examples are"
+  },
+  "722": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of the"
+  },
+  "723": {
+   "hit": 1,
+   "gen": " Tokyo.\n\nThe above examples are"
+  },
+  "724": {
+   "hit": 1,
+   "gen": " Japanese.\n\nThe above examples are"
+  },
+  "725": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "726": {
+   "hit": 0,
+   "gen": " China.\n\nThe above list is"
+  },
+  "727": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe above are just"
+  },
+  "728": {
+   "hit": 1,
+   "gen": " Ankara.\n\nThe above examples"
+  },
+  "729": {
+   "hit": 1,
+   "gen": " Turkish.\n\nThe above examples are"
+  },
+  "730": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "731": {
+   "hit": 0,
+   "gen": " Istanbul.\n\nThe first time I"
+  },
+  "732": {
+   "hit": 1,
+   "gen": " Turkish.\n\nThe above examples show"
+  },
+  "733": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "734": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "735": {
+   "hit": 1,
+   "gen": " the United States of America.\nThe"
+  },
+  "736": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "737": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "738": {
+   "hit": 1,
+   "gen": " Bucharest.\n\nThe list goes"
+  },
+  "739": {
+   "hit": 1,
+   "gen": " Romanian.\n\nThe above examples are"
+  },
+  "740": {
+   "hit": 1,
+   "gen": " Stockholm.\n\nThe above examples are"
+  },
+  "741": {
+   "hit": 1,
+   "gen": " Swedish.\n\nThe above examples are"
+  },
+  "742": {
+   "hit": 1,
+   "gen": " Italy.\nThe original language of The"
+  },
+  "743": {
+   "hit": 0,
+   "gen": " India.\n\nThe above list is"
+  },
+  "744": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "745": {
+   "hit": 1,
+   "gen": " Helsinki.\n\nThe above list is"
+  },
+  "746": {
+   "hit": 1,
+   "gen": " Finnish.\n\nThe above examples are"
+  },
+  "747": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of J"
+  },
+  "748": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "749": {
+   "hit": 1,
+   "gen": " the United States of America.\nThe"
+  },
+  "750": {
+   "hit": 0,
+   "gen": " Japan.\nThe iPhone was created by"
+  },
+  "751": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "752": {
+   "hit": 1,
+   "gen": " France.\nThe original language of The"
+  },
+  "753": {
+   "hit": 1,
+   "gen": " England.\nThe original language of The"
+  },
+  "754": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "755": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "756": {
+   "hit": 1,
+   "gen": " France.\n\nThe first person to"
+  },
+  "757": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "758": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "759": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "760": {
+   "hit": 1,
+   "gen": " the Netherlands.\nThe mother tongue of"
+  },
+  "761": {
+   "hit": 0,
+   "gen": " Mumbai.\n\nThe list goes on"
+  },
+  "762": {
+   "hit": 1,
+   "gen": " Hindi.\n\nThe question is,"
+  },
+  "763": {
+   "hit": 1,
+   "gen": " India.\nThe original language of The"
+  },
+  "764": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "765": {
+   "hit": 0,
+   "gen": " Belgium.\nThe mother tongue of Jean"
+  },
+  "766": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "767": {
+   "hit": 0,
+   "gen": " Japan.\n\nThe above examples are"
+  },
+  "768": {
+   "hit": 1,
+   "gen": " France.\n\nThe above are just"
+  },
+  "769": {
+   "hit": 1,
+   "gen": " China.\nThe original language of The"
+  },
+  "770": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "771": {
+   "hit": 0,
+   "gen": " France.\nThe mother tongue of M"
+  },
+  "772": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "773": {
+   "hit": 1,
+   "gen": " France.\n\nThe first person to"
+  },
+  "774": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "775": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "776": {
+   "hit": 1,
+   "gen": " Italy.\nThe original language of The"
+  },
+  "777": {
+   "hit": 1,
+   "gen": " the United States.\n\nThe above"
+  },
+  "778": {
+   "hit": 1,
+   "gen": " Warsaw.\n\nThe above examples are"
+  },
+  "779": {
+   "hit": 1,
+   "gen": " Polish.\n\nThe above examples are"
+  },
+  "780": {
+   "hit": 1,
+   "gen": " Israel.\n\nThe above examples are"
+  },
+  "781": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of El"
+  },
+  "782": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "783": {
+   "hit": 0,
+   "gen": " Austria.\nThe mother tongue of J"
+  },
+  "784": {
+   "hit": 0,
+   "gen": " California.\n\nThe above examples are"
+  },
+  "785": {
+   "hit": 0,
+   "gen": " Victoria.\nThe Great Wall of China"
+  },
+  "786": {
+   "hit": 1,
+   "gen": " English.\nThe Great Wall of China"
+  },
+  "787": {
+   "hit": 1,
+   "gen": " the United States of America.\nThe"
+  },
+  "788": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of Vladimir"
+  },
+  "789": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "790": {
+   "hit": 1,
+   "gen": " Russia.\nThe mother tongue of L"
+  },
+  "791": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "792": {
+   "hit": 0,
+   "gen": " Poland.\nThe original language of The"
+  },
+  "793": {
+   "hit": 1,
+   "gen": " France.\nThe mother tongue of Jean"
+  },
+  "794": {
+   "hit": 0,
+   "gen": " Martinique.\nThe mother tongue of"
+  }
+ }
+}

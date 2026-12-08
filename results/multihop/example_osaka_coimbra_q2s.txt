@@ -1,0 +1,85 @@
+﻿..\..\venv\Scripts\python.exe : 
+Au caractère Ligne:1 : 449
++ ... HREADS="8"; ..\..\venv\Scripts\python.exe show_example.py qwen05 smol ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+============================================================================================
+DONOR  qwen05: '... Osaka is a city in a country whose capital is'  (hidden step: Japan, answer Tokyo)
+RECIP  smol360: '... Coimbra is a city in a country whose capital is'  (hidden step: Portugal, answer Lisbon)
+Swap at the city word: donor layer 7/24 -> recipient layer 12/32, map = fact-rotation
+============================================================================================
+
+[1] DONOR qwen05, J-lens at the city word 'Osaka' (rank 0 = top word)
+ layer | rank Japan     | rank Tokyo     | top J-lens words
+     2 | 7246           | 7981           | ohana, Sak, Ak, akash, Ak, asha
+     4 | 18             | 42             | Osaka, japan, Japan, japanese, ichi, Yok
+     6 | 7              | 11             | Osaka, Japan, japan, ichi, Japan, Japanese
+     8 | 5              | 7              | Osaka, Japan, Japan, Tokyo, japan, Kyoto
+    10 | 4              | 8              | Osaka, Japan, Japan, japan, Tokyo, Japanese
+    12 | 4              | 6              | Osaka, Japan, Japan, Tokyo, japan, Japanese
+    14 | 3              | 5              | Osaka, Japan, Japan, Tokyo, japan, Japanese
+    16 | 2              | 6              | Osaka, Japan, Japan, japan, Tokyo, Kyoto
+    18 | 1              | 2              | Osaka, Japan, Tokyo, City, city, Kyoto
+    20 | 18             | 25             | is, isn, is, was, Osaka, are
+    22 | 57             | 63             | is, isn, has, was, is, are
+    donor's own answer: Tokyo 55%, Kyoto 18%, Osaka 11%, Hiro 2%, Kobe 1%
+
+[2] RECIPIENT smol360, J-lens at the city word 'Coimbra', before any swap
+ layer | rank Portugal  | rank Japan     | top J-lens words
+     2 | 33789          | 34087          | ing, bra, rapists, brach, ns, bra
+     5 | 45811          | 33458          | ns, cpu, ical, defic, ing, sys
+     8 | 44             | 41400          | fibres, civilisation, programme, programmes, harbour, organisation
+    11 | 8              | 19767          | Portuguese, fibres, civilisation, programme, programmes, organisation
+    14 | 1              | 5175           | Portuguese, Portugal, Iberian, Lisbon, Portug, Jesuits
+    17 | 1              | 3868           | Portuguese, Portugal, Lisbon, Iberian, Portug, Madrid
+    20 | 1              | 2054           | Portuguese, Portugal, Portug, Iberian, Spain, Lisbon
+    23 | 0              | 3435           | Portugal, Portuguese, Madrid, Barcelona, Lisbon, Spain
+    26 | 10             | 1324           | is, was, are, is, belongs, Spain
+    29 | 60             | 2170           | is, was, has, belongs, is, isn
+    recipient's own answer: Lisbon 83%, Co 4%, Port 2%, É 2%, V 1%
+
+Rotation: Plato's Key, fit on 846 one-hop facts both models know (no city questions).
+  shape 960 x 896  (recipient width x donor width), global scale s = 11.632
+
+[3] THE VECTOR WE MOVE (city word, before the recipient runs on it)
+  donor state, read by the DONOR's J-lens at layer 7:
+      rank Japan=5  top: Osaka, Japan, Japan, japan, Tokyo, Kyoto, Japanese, yen
+  rotated + scaled vector, read by the RECIPIENT's J-lens at layer 12:
+      rank Japan=0  rank Portugal=1817  top: Japan, Japanese, Tokyo, Taiwan, Taiwanese, Nagasaki, Japanese, Japan
+  recipient's own state it replaces, read by the RECIPIENT's J-lens at layer 12:
+      rank Japan=18661  rank Portugal=1  top: Portuguese, Portugal, Iberian, Lisbon, fibres, Portug, Catalan, Flemish
+  cosine(rotated donor vector, recipient's own vector), both centered: -0.06
+
+[4] RECIPIENT smol360 AFTER THE SWAP
+  answer before: Lisbon 83%, Co 4%, Port 2%, É 2%, V 1%
+  answer after : Tokyo 90%, Y 2%, K 1%, N 1%, T 1%
+
+  J-lens at the city word 'Coimbra' after the swap (layers before 12 are unchanged)
+ layer | rank Portugal  | rank Japan     | top J-lens words
+     2 | 33789          | 34087          | ing, bra, rapists, brach, ns, bra
+     5 | 45811          | 33458          | ns, cpu, ical, defic, ing, sys
+     8 | 44             | 41400          | fibres, civilisation, programme, programmes, harbour, organisation
+    11 | 8              | 19767          | Portuguese, fibres, civilisation, programme, programmes, organisation
+    14 | 1016           | 1              | Tokyo, Japan, Nagasaki, Taiwan, Japanese, Taiwanese
+    17 | 1038           | 1              | Tokyo, Japan, Nagasaki, Taiwan, Japanese, Japan
+    20 | 404            | 0              | Japan, Japanese, Taiwan, Tokyo, Nagasaki, Taiwanese
+    23 | 724            | 1              | Tokyo, Japan, Taiwan, Japanese, manga, Taiwanese
+    26 | 674            | 10             | is, was, are, City, is, isn
+    29 | 2148           | 37             | is, was, is, has, belongs, isn
+
+  J-lens at the last word 'is' (where the answer is produced) after the swap
+ layer | rank Portugal  | rank Japan     | rank Tokyo     | top J-lens words
+     2 | 45146          | 22343          | 46262          | nt, lr, ometimes, cels, tk, everal
+     5 | 36500          | 10032          | 37797          | because, lr, cannot, rt, trees, rizes
+     8 | 23693          | 7515           | 40874          | ai, papill, apple, rizes, nt, rative
+    11 | 4775           | 1267           | 24512          | countries, country, mathemat, reason, water, rative
+    14 | 989            | 721            | 7079           | Landsat, UNESCO, tourist, tourism, Ukraine, government
+    17 | 196            | 729            | 1365           | Ukraine, Kazakhstan, Belarus, Landsat, city, Russia
+    20 | 89             | 1121           | 1004           | Hadrian, Belarus, Landsat, Belg, Russia, Kazakhstan
+    23 | 38             | 277            | 78             | Rio, Warsaw, Brazil, Fort, Lake, Kar
+    26 | 555            | 233            | 2              | City, city, Tokyo, Budapest, Helsinki, Moscow
+    29 | 1613           | 1              | 0              | Tokyo, Japan, Kyoto, Nagasaki, Beijing, Seoul
+============================================================================================

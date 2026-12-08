@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:02<11:12,  2.33s/it]Loading weights:  84%|████████▍ | 244/290 [00:02<00:00, 139.44it/s]Loading weights: 100%|██████████| 290/290 [00:02<00:00, 107.97it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<02:20,  2.06it/s]Loading weights:  37%|███▋      | 108/290 [00:00<00:00, 243.27it/s]Loading weights:  59%|█████▊    | 170/290 [00:00<00:00, 227.20it/s]Loading weights:  74%|███████▍  | 214/290 [00:01<00:00, 211.16it/s]Loading weights:  86%|████████▌ | 248/290 [00:01<00:00, 202.56it/s]Loading weights:  95%|█████████▌| 276/290 [00:01<00:00, 199.27it/s]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 191.99it/s]
+[     7s] items both models answer (capital): 53
+[    13s] shared-span token counts donor {7} recipient {7}
+[    23s] step1 qwen05: bridge country in J-lens top-10 (any position) by layer: 1:0% 2:0% 3:0% 4:8% 5:40% 6:66% 7:89% 8:87% 9:92% 10:96% 11:98% 12:98% 13:94% 14:92% 15:100% 16:100% 17:98% 18:92% 19:96% 20:92% 21:100% 22:100% 23:100%
+[    23s] step1 qwen05: same with the logit lens: 1:0% 2:0% 3:0% 4:0% 5:0% 6:0% 7:0% 8:0% 9:0% 10:0% 11:0% 12:0% 13:0% 14:0% 15:0% 16:0% 17:0% 18:0% 19:0% 20:0% 21:30% 22:98% 23:100%
+[    23s] step1 smol360: bridge country in J-lens top-10 (any position) by layer: 1:0% 2:0% 3:0% 4:0% 5:4% 6:2% 7:17% 8:49% 9:53% 10:72% 11:75% 12:85% 13:89% 14:91% 15:91% 16:89% 17:89% 18:92% 19:92% 20:94% 21:98% 22:98% 23:96% 24:100% 25:98% 26:100% 27:100% 28:100% 29:100% 30:100% 31:100%
+[    23s] step1 smol360: same with the logit lens: 1:0% 2:0% 3:0% 4:0% 5:0% 6:0% 7:0% 8:0% 9:0% 10:0% 11:0% 12:0% 13:0% 14:0% 15:0% 16:0% 17:0% 18:0% 19:0% 20:0% 21:0% 22:0% 23:0% 24:0% 25:0% 26:0% 27:85% 28:94% 29:81% 30:66% 31:75%
+[    23s] one-hop facts for the fact-rotation: 846
+[    24s] shared words for the word-rotation: 24413
+[    24s] swaps val 160 test 400
+[    27s] no-patch baseline (recipient already gives donor's answer): 0.0%
+[   180s] role=both fact: best layers donor 5/24 recipient 6/32, val 65.0%
+[   317s] role=both word: best layers donor 10/24 recipient 10/32, val 54.4%
+[   339s] role=both TEST  fact 65.8%  word 45.0%  self 88.8%  best control 0.0%  (n=400)
+[   448s] role=city fact: best layers donor 7/24 recipient 12/32, val 78.1%
+[   511s] role=city word: best layers donor 11/24 recipient 12/32, val 80.6%
+[   525s] role=city TEST  fact 65.2%  word 55.5%  self 86.2%  best control 3.8%  (n=400)
+[   618s] role=shared fact: best layers donor 2/24 recipient 3/32, val 0.0%
+[   685s] role=shared word: best layers donor 2/24 recipient 3/32, val 0.0%
+[   701s] role=shared TEST  fact 0.0%  word 0.0%  self 0.0%  best control 0.0%  (n=400)
+[   730s] step5 none: donor country in recipient's J-lens top-10 52%, own country 100%, donor beats own 0%
+[   765s] step5 fact: donor country in recipient's J-lens top-10 88%, own country 57%, donor beats own 76%
+[   800s] step5 word: donor country in recipient's J-lens top-10 77%, own country 69%, donor beats own 54%
+[   827s] step5 self: donor country in recipient's J-lens top-10 96%, own country 64%, donor beats own 87%
+[   863s] step5: answer flips in 73% of swaps where the lens shows the donor's country on top, vs 44% where it does not
+[   863s] smuggling check (donor states at the planted layer): {'median_rank_bridge': 14.0, 'median_rank_capital': 13.0, 'bridge_top10': 0.4444444444444444, 'capital_top10': 0.37037037037037035}
+[   874s] cross-task (asked the language, donor states from capital prompts): {'fact': '70.8%', 'word': '52.5%', 'self': '95.5%', 'random': '0.5%'} n = 400
+[   874s] saved ../../results/multihop/qwen05_to_smol360.json

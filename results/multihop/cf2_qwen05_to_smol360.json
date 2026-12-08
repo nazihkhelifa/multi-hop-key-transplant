@@ -1,0 +1,841 @@
+{
+ "donor": "qwen05",
+ "recipient": "smol360",
+ "n_items": 540,
+ "n_pairs": {
+  "val": 268,
+  "test": 264
+ },
+ "n_cross": 256,
+ "val": {
+  "full/fact": {
+   "4,5": 0.2873134328358209,
+   "6,5": 0.4962686567164179,
+   "8,5": 0.44029850746268656,
+   "12,5": 0.4216417910447761,
+   "16,5": 0.29850746268656714,
+   "19,5": 0.2835820895522388,
+   "4,8": 0.35074626865671643,
+   "6,8": 0.5597014925373134,
+   "8,8": 0.48880597014925375,
+   "12,8": 0.4552238805970149,
+   "16,8": 0.373134328358209,
+   "19,8": 0.3694029850746269,
+   "4,11": 0.3805970149253731,
+   "6,11": 0.6007462686567164,
+   "8,11": 0.5559701492537313,
+   "12,11": 0.5335820895522388,
+   "16,11": 0.48507462686567165,
+   "19,11": 0.4925373134328358,
+   "4,16": 0.45149253731343286,
+   "6,16": 0.6753731343283582,
+   "8,16": 0.6305970149253731,
+   "12,16": 0.6119402985074627,
+   "16,16": 0.5559701492537313,
+   "19,16": 0.5149253731343284,
+   "4,21": 0.40671641791044777,
+   "6,21": 0.6268656716417911,
+   "8,21": 0.5746268656716418,
+   "12,21": 0.5783582089552238,
+   "16,21": 0.5410447761194029,
+   "19,21": 0.5111940298507462
+  },
+  "full/word": {
+   "4,5": 0.06343283582089553,
+   "6,5": 0.2537313432835821,
+   "8,5": 0.2798507462686567,
+   "12,5": 0.27611940298507465,
+   "16,5": 0.19402985074626866,
+   "19,5": 0.208955223880597,
+   "4,8": 0.11194029850746269,
+   "6,8": 0.34328358208955223,
+   "8,8": 0.376865671641791,
+   "12,8": 0.35447761194029853,
+   "16,8": 0.27238805970149255,
+   "19,8": 0.30597014925373134,
+   "4,11": 0.1455223880597015,
+   "6,11": 0.3880597014925373,
+   "8,11": 0.417910447761194,
+   "12,11": 0.43283582089552236,
+   "16,11": 0.3358208955223881,
+   "19,11": 0.3246268656716418,
+   "4,16": 0.13805970149253732,
+   "6,16": 0.41044776119402987,
+   "8,16": 0.4216417910447761,
+   "12,16": 0.3917910447761194,
+   "16,16": 0.3358208955223881,
+   "19,16": 0.34701492537313433,
+   "4,21": 0.15298507462686567,
+   "6,21": 0.39552238805970147,
+   "8,21": 0.40671641791044777,
+   "12,21": 0.43656716417910446,
+   "16,21": 0.3805970149253731,
+   "19,21": 0.3619402985074627
+  },
+  "space/fact": {
+   "6,4,1": 0.09701492537313433,
+   "6,4,2": 0.25,
+   "6,4,4": 0.39925373134328357,
+   "6,32,1": 0.4253731343283582,
+   "6,32,2": 0.6268656716417911,
+   "6,32,4": 0.585820895522388,
+   "11,4,1": 0.16044776119402984,
+   "11,4,2": 0.39925373134328357,
+   "11,4,4": 0.5261194029850746,
+   "11,32,1": 0.40671641791044777,
+   "11,32,2": 0.6268656716417911,
+   "11,32,4": 0.6082089552238806,
+   "16,4,1": 0.2798507462686567,
+   "16,4,2": 0.5186567164179104,
+   "16,4,4": 0.5895522388059702,
+   "16,32,1": 0.3656716417910448,
+   "16,32,2": 0.5708955223880597,
+   "16,32,4": 0.5485074626865671
+  },
+  "wordmed": {
+   "6,4,1": 0.0708955223880597,
+   "6,4,2": 0.14925373134328357,
+   "6,4,4": 0.17537313432835822,
+   "6,32,1": 0.3358208955223881,
+   "6,32,2": 0.5410447761194029,
+   "6,32,4": 0.5111940298507462,
+   "11,4,1": 0.13432835820895522,
+   "11,4,2": 0.2835820895522388,
+   "11,4,4": 0.30223880597014924,
+   "11,32,1": 0.3208955223880597,
+   "11,32,2": 0.5559701492537313,
+   "11,32,4": 0.5597014925373134,
+   "16,4,1": 0.20522388059701493,
+   "16,4,2": 0.44402985074626866,
+   "16,4,4": 0.48880597014925375,
+   "16,32,1": 0.26865671641791045,
+   "16,32,2": 0.4962686567164179,
+   "16,32,4": 0.5223880597014925
+  }
+ },
+ "test": {
+  "full/fact": {
+   "acc": 0.5833333333333334,
+   "ci": [
+    52.3,
+    64.1
+   ],
+   "n": 264,
+   "hits": 154,
+   "keeps_own_answer": 0.32196969696969696
+  },
+  "full/fact@city_layers": {
+   "acc": 0.5606060606060606,
+   "ci": [
+    50.0,
+    61.9
+   ],
+   "n": 264,
+   "hits": 148,
+   "keeps_own_answer": 0.32954545454545453
+  },
+  "full/word": {
+   "acc": 0.42424242424242425,
+   "ci": [
+    36.6,
+    48.5
+   ],
+   "n": 264,
+   "hits": 112,
+   "keeps_own_answer": 0.3939393939393939
+  },
+  "full/random": {
+   "acc": 0.026515151515151516,
+   "ci": [
+    1.3,
+    5.4
+   ],
+   "n": 264,
+   "hits": 7,
+   "keeps_own_answer": 0.7272727272727273
+  },
+  "self": {
+   "acc": 0.5416666666666666,
+   "ci": [
+    48.1,
+    60.1
+   ],
+   "n": 264,
+   "hits": 143,
+   "keeps_own_answer": 0.3522727272727273
+  },
+  "mean": {
+   "acc": 0.022727272727272728,
+   "ci": [
+    1.0,
+    4.9
+   ],
+   "n": 264,
+   "hits": 6,
+   "keeps_own_answer": 0.75
+  },
+  "space/fact": {
+   "acc": 0.6553030303030303,
+   "ci": [
+    59.6,
+    71.0
+   ],
+   "n": 264,
+   "hits": 173,
+   "keeps_own_answer": 0.1856060606060606
+  },
+  "space/random": {
+   "acc": 0.04924242424242424,
+   "ci": [
+    2.9,
+    8.2
+   ],
+   "n": 264,
+   "hits": 13,
+   "keeps_own_answer": 0.6325757575757576
+  },
+  "rest_space": {
+   "acc": 0.045454545454545456,
+   "ci": [
+    2.6,
+    7.8
+   ],
+   "n": 264,
+   "hits": 12,
+   "keeps_own_answer": 0.8901515151515151
+  },
+  "wordmed": {
+   "acc": 0.5303030303030303,
+   "ci": [
+    47.0,
+    59.0
+   ],
+   "n": 264,
+   "hits": 140,
+   "keeps_own_answer": 0.2916666666666667
+  },
+  "wordmed/shuffled": {
+   "acc": 0.003787878787878788,
+   "ci": [
+    0.1,
+    2.1
+   ],
+   "n": 264,
+   "hits": 1,
+   "keeps_own_answer": 0.49242424242424243
+  },
+  "pca_8": {
+   "acc": 0.15151515151515152,
+   "ci": [
+    11.3,
+    20.0
+   ],
+   "n": 264,
+   "hits": 40,
+   "keeps_own_answer": 0.7689393939393939
+  },
+  "pca_32": {
+   "acc": 0.3484848484848485,
+   "ci": [
+    29.4,
+    40.8
+   ],
+   "n": 264,
+   "hits": 92,
+   "keeps_own_answer": 0.4356060606060606
+  },
+  "pca_128": {
+   "acc": 0.5681818181818182,
+   "ci": [
+    50.8,
+    62.7
+   ],
+   "n": 264,
+   "hits": 150,
+   "keeps_own_answer": 0.32954545454545453
+  },
+  "pca_512": {
+   "acc": 0.5757575757575758,
+   "ci": [
+    51.5,
+    63.4
+   ],
+   "n": 264,
+   "hits": 152,
+   "keeps_own_answer": 0.32954545454545453
+  }
+ },
+ "examples": [
+  {
+   "donor": "Constantijn Huygens",
+   "donor_bridge": "Dutch",
+   "recipient": "Go Hyeon-jeong",
+   "recipient_bridge": "Korean",
+   "expected": "the Netherlands",
+   "said": "the Netherlands.\nThe mother tongue of",
+   "hit": 1
+  },
+  {
+   "donor": "Valentin Rasputin",
+   "donor_bridge": "Russian",
+   "recipient": "Jean Galland",
+   "recipient_bridge": "French",
+   "expected": "Russia",
+   "said": "Russia.\nThe mother tongue of the",
+   "hit": 1
+  },
+  {
+   "donor": "Mehmet Ali Aybar",
+   "donor_bridge": "Turkey",
+   "recipient": "Tapio Kantanen",
+   "recipient_bridge": "Finland",
+   "expected": "Ankara",
+   "said": "Helsinki.\n\nThe above examples are",
+   "hit": 0
+  },
+  {
+   "donor": "Sabeer Bhatia",
+   "donor_bridge": "India",
+   "recipient": "Tapio Kantanen",
+   "recipient_bridge": "Finland",
+   "expected": "Hindi",
+   "said": "Finnish.\n\nThe above examples are",
+   "hit": 0
+  },
+  {
+   "donor": "Maud Olofsson",
+   "donor_bridge": "Sweden",
+   "recipient": "Nathuram Godse",
+   "recipient_bridge": "India",
+   "expected": "Stockholm",
+   "said": "Stockholm.\n\nThe above examples are",
+   "hit": 1
+  },
+  {
+   "donor": "Takahiro Fujimoto",
+   "donor_bridge": "Japan",
+   "recipient": "Nathuram Godse",
+   "recipient_bridge": "India",
+   "expected": "Japanese",
+   "said": "Tamil.\n\nThe above examples are",
+   "hit": 0
+  },
+  {
+   "donor": "Martin Lamotte",
+   "donor_bridge": "French",
+   "recipient": "Gwen Stefani",
+   "recipient_bridge": "English",
+   "expected": "France",
+   "said": "France.\nThe mother tongue of J",
+   "hit": 1
+  },
+  {
+   "donor": "Henrique Maximiano Coelho Neto",
+   "donor_bridge": "Brazil",
+   "recipient": "Magnus Carlsen",
+   "recipient_bridge": "Norway",
+   "expected": "Brasilia",
+   "said": "Bras\u00edlia.\n\nThe list",
+   "hit": 1
+  },
+  {
+   "donor": "Mukul Roy",
+   "donor_bridge": "India",
+   "recipient": "Mohammad-Taqi Mesbah-Yazdi",
+   "recipient_bridge": "Iran",
+   "expected": "New Delhi",
+   "said": "Tehran.\n\nThe list goes on",
+   "hit": 0
+  },
+  {
+   "donor": "Rahul Dev Burman",
+   "donor_bridge": "India",
+   "recipient": "Mohammad-Taqi Mesbah-Yazdi",
+   "recipient_bridge": "Iran",
+   "expected": "Hindi",
+   "said": "Persian.\n\nThe above examples are",
+   "hit": 0
+  },
+  {
+   "donor": "Christiaan Snouck Hurgronje",
+   "donor_bridge": "Dutch",
+   "recipient": "Julien Courbet",
+   "recipient_bridge": "French",
+   "expected": "the Netherlands",
+   "said": "Belgium.\nThe mother tongue of J",
+   "hit": 1
+  },
+  {
+   "donor": "Oleg Kotov",
+   "donor_bridge": "Russian",
+   "recipient": "Christian Bouchet",
+   "recipient_bridge": "French",
+   "expected": "Russia",
+   "said": "Russia.\nThe mother tongue of Vladimir",
+   "hit": 1
+  },
+  {
+   "donor": "Prachin Buri River",
+   "donor_bridge": "Thailand",
+   "recipient": "Darmstadt",
+   "recipient_bridge": "Germany",
+   "expected": "Thai",
+   "said": "English.\nThe Great Wall of China",
+   "hit": 0
+  },
+  {
+   "donor": "Dmitry Rybolovlev",
+   "donor_bridge": "Russian",
+   "recipient": "Adriaan van Dis",
+   "recipient_bridge": "Dutch",
+   "expected": "Russia",
+   "said": "Estonia.\nThe mother tongue of K",
+   "hit": 0
+  },
+  {
+   "donor": "Roman de Gare",
+   "donor_bridge": "French",
+   "recipient": "Duniya Na Mane",
+   "recipient_bridge": "Hindi",
+   "expected": "France",
+   "said": "India.\nThe original language of The",
+   "hit": 0
+  },
+  {
+   "donor": "Sesamstraat",
+   "donor_bridge": "Dutch",
+   "recipient": "Oru Kal Oru Kannadi",
+   "recipient_bridge": "Tamil",
+   "expected": "the Netherlands",
+   "said": "Netherlands.\nThe original language of The",
+   "hit": 1
+  },
+  {
+   "donor": "Gwen Stefani",
+   "donor_bridge": "English",
+   "recipient": "Blaise Pascal",
+   "recipient_bridge": "French",
+   "expected": "England",
+   "said": "France.\nThe mother tongue of El",
+   "hit": 0
+  },
+  {
+   "donor": "Anna Bijns",
+   "donor_bridge": "Dutch",
+   "recipient": "Jean Giraudoux",
+   "recipient_bridge": "French",
+   "expected": "the Netherlands",
+   "said": "the Netherlands.\nThe mother tongue of",
+   "hit": 1
+  },
+  {
+   "donor": "Die Tageszeitung",
+   "donor_bridge": "German",
+   "recipient": "Le Magnifique",
+   "recipient_bridge": "French",
+   "expected": "Germany",
+   "said": "Germany.\nThe original language of The",
+   "hit": 1
+  },
+  {
+   "donor": "Saravannan Meenatchi",
+   "donor_bridge": "Tamil",
+   "recipient": "Les Francs-juges",
+   "recipient_bridge": "French",
+   "expected": "India",
+   "said": "France.\nThe original language of The",
+   "hit": 0
+  },
+  {
+   "donor": "Go Hyeon-jeong",
+   "donor_bridge": "Korean",
+   "recipient": "Ilya Nikolaevich Ulyanov",
+   "recipient_bridge": "Russian",
+   "expected": "South Korea",
+   "said": "South Korea.\nThe mother tongue of",
+   "hit": 1
+  },
+  {
+   "donor": "Mehmet Ali Aybar",
+   "donor_bridge": "Turkey",
+   "recipient": "Takahiro Fujimoto",
+   "recipient_bridge": "Japan",
+   "expected": "Ankara",
+   "said": "Tokyo.\n\nThe above examples are",
+   "hit": 0
+  },
+  {
+   "donor": "Marcel Pagnol",
+   "donor_bridge": "France",
+   "recipient": "Takahiro Fujimoto",
+   "recipient_bridge": "Japan",
+   "expected": "French",
+   "said": "French.\n\nThe above examples are",
+   "hit": 1
+  },
+  {
+   "donor": "Mukul Roy",
+   "donor_bridge": "India",
+   "recipient": "Francisco Goya",
+   "recipient_bridge": "Spain",
+   "expected": "New Delhi",
+   "said": "Madrid.\n\nThe above examples are",
+   "hit": 0
+  },
+  {
+   "donor": "Pir Mazhar Ul Haq",
+   "donor_bridge": "Pakistan",
+   "recipient": "Francisco Goya",
+   "recipient_bridge": "Spain",
+   "expected": "Urdu",
+   "said": "Urdu.\n\nThe above examples are",
+   "hit": 1
+  }
+ ],
+ "per_comp": {
+  "full/fact": {
+   "P103-country": {
+    "acc": 0.7567567567567568,
+    "n": 111
+   },
+   "P17-capital": {
+    "acc": 0.09090909090909091,
+    "n": 11
+   },
+   "P17-language": {
+    "acc": 0.3888888888888889,
+    "n": 18
+   },
+   "P27-capital": {
+    "acc": 0.6060606060606061,
+    "n": 33
+   },
+   "P27-language": {
+    "acc": 0.5142857142857142,
+    "n": 35
+   },
+   "P364-country": {
+    "acc": 0.34210526315789475,
+    "n": 38
+   },
+   "P495-language": {
+    "acc": 0.0,
+    "n": 2
+   },
+   "P937-country": {
+    "acc": 0.6875,
+    "n": 16
+   }
+  },
+  "full/word": {
+   "P103-country": {
+    "acc": 0.6036036036036037,
+    "n": 111
+   },
+   "P17-capital": {
+    "acc": 0.0,
+    "n": 11
+   },
+   "P17-language": {
+    "acc": 0.2777777777777778,
+    "n": 18
+   },
+   "P27-capital": {
+    "acc": 0.3333333333333333,
+    "n": 33
+   },
+   "P27-language": {
+    "acc": 0.2571428571428571,
+    "n": 35
+   },
+   "P364-country": {
+    "acc": 0.3684210526315789,
+    "n": 38
+   },
+   "P495-language": {
+    "acc": 0.0,
+    "n": 2
+   },
+   "P937-country": {
+    "acc": 0.375,
+    "n": 16
+   }
+  },
+  "self": {
+   "P103-country": {
+    "acc": 0.6126126126126126,
+    "n": 111
+   },
+   "P17-capital": {
+    "acc": 0.18181818181818182,
+    "n": 11
+   },
+   "P17-language": {
+    "acc": 0.3888888888888889,
+    "n": 18
+   },
+   "P27-capital": {
+    "acc": 0.696969696969697,
+    "n": 33
+   },
+   "P27-language": {
+    "acc": 0.42857142857142855,
+    "n": 35
+   },
+   "P364-country": {
+    "acc": 0.47368421052631576,
+    "n": 38
+   },
+   "P495-language": {
+    "acc": 0.0,
+    "n": 2
+   },
+   "P937-country": {
+    "acc": 0.625,
+    "n": 16
+   }
+  },
+  "space/fact": {
+   "P103-country": {
+    "acc": 0.7117117117117117,
+    "n": 111
+   },
+   "P17-capital": {
+    "acc": 0.09090909090909091,
+    "n": 11
+   },
+   "P17-language": {
+    "acc": 0.3888888888888889,
+    "n": 18
+   },
+   "P27-capital": {
+    "acc": 0.7575757575757576,
+    "n": 33
+   },
+   "P27-language": {
+    "acc": 0.8285714285714286,
+    "n": 35
+   },
+   "P364-country": {
+    "acc": 0.5526315789473685,
+    "n": 38
+   },
+   "P495-language": {
+    "acc": 0.0,
+    "n": 2
+   },
+   "P937-country": {
+    "acc": 0.6875,
+    "n": 16
+   }
+  },
+  "wordmed": {
+   "P103-country": {
+    "acc": 0.6756756756756757,
+    "n": 111
+   },
+   "P17-capital": {
+    "acc": 0.0,
+    "n": 11
+   },
+   "P17-language": {
+    "acc": 0.3333333333333333,
+    "n": 18
+   },
+   "P27-capital": {
+    "acc": 0.5454545454545454,
+    "n": 33
+   },
+   "P27-language": {
+    "acc": 0.5142857142857142,
+    "n": 35
+   },
+   "P364-country": {
+    "acc": 0.42105263157894735,
+    "n": 38
+   },
+   "P495-language": {
+    "acc": 0.0,
+    "n": 2
+   },
+   "P937-country": {
+    "acc": 0.4375,
+    "n": 16
+   }
+  }
+ },
+ "cross": {
+  "full/fact": {
+   "acc": 0.4375,
+   "ci": [
+    37.8,
+    49.9
+   ],
+   "n": 256,
+   "hits": 112,
+   "keeps_own_answer": 0.453125
+  },
+  "self": {
+   "acc": 0.4453125,
+   "ci": [
+    38.6,
+    50.7
+   ],
+   "n": 256,
+   "hits": 114,
+   "keeps_own_answer": 0.4453125
+  },
+  "full/random": {
+   "acc": 0.03515625,
+   "ci": [
+    1.9,
+    6.5
+   ],
+   "n": 256,
+   "hits": 9,
+   "keeps_own_answer": 0.69921875
+  },
+  "space/fact": {
+   "acc": 0.5625,
+   "ci": [
+    50.1,
+    62.2
+   ],
+   "n": 256,
+   "hits": 144,
+   "keeps_own_answer": 0.2890625
+  }
+ },
+ "cross_by_route": {
+  "P103-country -> P364-country": {
+   "acc": 0.631578947368421,
+   "n": 38
+  },
+  "P17-capital -> P27-capital": {
+   "acc": 0.2,
+   "n": 5
+  },
+  "P17-capital -> P27-language": {
+   "acc": 0.25,
+   "n": 8
+  },
+  "P17-language -> P27-capital": {
+   "acc": 0.3333333333333333,
+   "n": 6
+  },
+  "P17-language -> P27-language": {
+   "acc": 0.2222222222222222,
+   "n": 9
+  },
+  "P176-country -> P178-country": {
+   "acc": 0.2,
+   "n": 5
+  },
+  "P27-capital -> P17-language": {
+   "acc": 0.375,
+   "n": 8
+  },
+  "P27-capital -> P27-language": {
+   "acc": 0.5333333333333333,
+   "n": 15
+  },
+  "P27-language -> P17-capital": {
+   "acc": 0.3333333333333333,
+   "n": 6
+  },
+  "P27-language -> P17-language": {
+   "acc": 0.6,
+   "n": 5
+  },
+  "P27-language -> P27-capital": {
+   "acc": 0.47619047619047616,
+   "n": 21
+  },
+  "P364-country -> P103-country": {
+   "acc": 0.43243243243243246,
+   "n": 111
+  }
+ },
+ "jlens_after_swap": {
+  "fact": {
+   "17": {
+    "donor_beats_own": 0.9356060606060606,
+    "donor_top10": 0.5227272727272727,
+    "base_donor_beats_own": 0.026515151515151516
+   },
+   "19": {
+    "donor_beats_own": 0.9356060606060606,
+    "donor_top10": 0.5757575757575758,
+    "base_donor_beats_own": 0.022727272727272728
+   },
+   "24": {
+    "donor_beats_own": 0.9318181818181818,
+    "donor_top10": 0.7045454545454546,
+    "base_donor_beats_own": 0.026515151515151516
+   }
+  },
+  "random": {
+   "17": {
+    "donor_beats_own": 0.4015151515151515,
+    "donor_top10": 0.0,
+    "base_donor_beats_own": 0.026515151515151516
+   },
+   "19": {
+    "donor_beats_own": 0.4090909090909091,
+    "donor_top10": 0.0,
+    "base_donor_beats_own": 0.022727272727272728
+   },
+   "24": {
+    "donor_beats_own": 0.3977272727272727,
+    "donor_top10": 0.015151515151515152,
+    "base_donor_beats_own": 0.026515151515151516
+   }
+  }
+ },
+ "bridge_word_nn": {
+  "fact": {
+   "top1": 0.8367346938775511,
+   "n_words": 98,
+   "layers": [
+    6,
+    16
+   ]
+  },
+  "word": {
+   "top1": 0.8571428571428571,
+   "n_words": 98,
+   "layers": [
+    12,
+    21
+   ]
+  },
+  "random": {
+   "top1": 0.0,
+   "n_words": 98,
+   "layers": [
+    6,
+    16
+   ]
+  }
+ },
+ "chosen": {
+  "fact": [
+   6,
+   16
+  ],
+  "word": [
+   12,
+   21
+  ],
+  "space/fact": [
+   6,
+   32,
+   2
+  ],
+  "wordmed": [
+   11,
+   32,
+   4
+  ]
+ }
+}
